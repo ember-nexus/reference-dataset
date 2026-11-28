@@ -1,0 +1,9 @@
+{
+  "type": "User",
+  "id": "02IiNr0FNRCl3fEbgaYNGZQWLqlyPDiDRCks1",
+  "data": {
+    "name": "Giver",
+    "email": "owns-user-allButGovernAndCreateOnRecipient@grantMatrix.security.localhost.dev",
+    "scenario": "security.grantMatrix"
+  }
+}

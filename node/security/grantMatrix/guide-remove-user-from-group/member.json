@@ -1,0 +1,9 @@
+{
+  "type": "User",
+  "id": "02IiNr0FNRCl5xQ5I0A1jZFSj3v4UZONnARRe",
+  "data": {
+    "name": "Member",
+    "email": "guide-remove-user-from-group-member@grantMatrix.security.localhost.dev",
+    "scenario": "security.grantMatrix"
+  }
+}

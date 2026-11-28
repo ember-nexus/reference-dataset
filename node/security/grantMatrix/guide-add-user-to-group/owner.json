@@ -1,0 +1,9 @@
+{
+  "type": "User",
+  "id": "02IiNr0FNRCl5rhkTsq98IiP0wrskUUASkhxw",
+  "data": {
+    "name": "Group owner",
+    "email": "guide-add-user-to-group-owner@grantMatrix.security.localhost.dev",
+    "scenario": "security.grantMatrix"
+  }
+}

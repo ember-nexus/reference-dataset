@@ -1,0 +1,9 @@
+{
+  "type": "User",
+  "id": "02IiNr0FNRCl5tn3DxgbY5BR25NfQsfQ6l3mK",
+  "data": {
+    "name": "Newcomer",
+    "email": "guide-add-user-to-group-newcomer@grantMatrix.security.localhost.dev",
+    "scenario": "security.grantMatrix"
+  }
+}

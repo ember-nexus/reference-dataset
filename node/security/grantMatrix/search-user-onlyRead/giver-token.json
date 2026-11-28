@@ -1,0 +1,11 @@
+{
+  "type": "Token",
+  "id": "02IiNr0FNRCl0w5Phqs16Xj5HH9HM4JKOcnsJ",
+  "data": {
+    "token": "secret-token:HaczOShTVGRxiK1CA3BJt1",
+    "hash": "e7e917f4f0b5629863473ddb3edc3f4c37ec9f3a047de70fa2a589b148ed64ff",
+    "note": "Token contains token only due to testing purposes.",
+    "state": "ACTIVE",
+    "scenario": "security.grantMatrix"
+  }
+}

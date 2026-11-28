@@ -1,0 +1,9 @@
+{
+  "type": "HAS_GOVERN_ACCESS",
+  "id": "02IiNr0FNRCkyT1dF27MsmCOFi9xxjISY1qeq",
+  "start": "02IiNr0FNRCkyQPmxTWp9EDhg0ZOlf4Hsnys2",
+  "end": "02IiNr0FNRCkyRytUynXomieqANiGikX4673F",
+  "data": {
+    "scenario": "security.grantMatrix"
+  }
+}

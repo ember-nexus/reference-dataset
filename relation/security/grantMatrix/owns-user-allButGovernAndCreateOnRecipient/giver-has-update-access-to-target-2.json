@@ -1,0 +1,9 @@
+{
+  "type": "HAS_UPDATE_ACCESS",
+  "id": "02IiNr0FNRCl3iMMFNIuHNHsb9Xkp5MwMUzXo",
+  "start": "02IiNr0FNRCl3fEbgaYNGZQWLqlyPDiDRCks1",
+  "end": "02IiNr0FNRCl3gnLBaHvT7YcKa8mTCiQ2D5sb",
+  "data": {
+    "scenario": "security.grantMatrix"
+  }
+}
