@@ -1,0 +1,9 @@
+{
+  "type": "HAS_READ_ACCESS",
+  "id": "02IiNr0FNRCl3SmWePdDDBTmmCT19ayoY42v6",
+  "start": "02IiNr0FNRCl3QCdiBHKtj7rtyMLg3gcUo0AE",
+  "end": "02IiNr0FNRCkxRCHEPHSxFSGU8CxUAk56rBhy",
+  "data": {
+    "scenario": "security.grantMatrix"
+  }
+}

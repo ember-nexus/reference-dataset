@@ -1,0 +1,9 @@
+{
+  "type": "OWNS",
+  "id": "02IiNr0FNRCl1vpIZ2NAsPLZoxjZjvSnh4OLr",
+  "start": "02IiNr0FNRCl1tl1OkVefbRXdnhdQvpGARPus",
+  "end": "02IiNr0FNRCl1vIoyqJdYf0MZvN96V4lQ3qid",
+  "data": {
+    "scenario": "security.grantMatrix"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "User",
+  "id": "02IiNr0FNRCl247USLj50xFNriKfCu2mGqglD",
+  "data": {
+    "name": "Giver",
+    "email": "create-user-requestConditional-governAndX@grantMatrix.security.localhost.dev",
+    "scenario": "security.grantMatrix"
+  }
+}

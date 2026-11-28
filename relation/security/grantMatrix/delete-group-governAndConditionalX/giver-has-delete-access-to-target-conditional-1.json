@@ -1,0 +1,10 @@
+{
+  "type": "HAS_DELETE_ACCESS",
+  "id": "02IiNr0FNRCl0dP0CCTaiNd4NskpfctthcpDJ",
+  "start": "02IiNr0FNRCl0aHHnLqHh4Kz36YULC9r2dXqE",
+  "end": "02IiNr0FNRCl0bqKTDeRL8scOdIENF21GgDEL",
+  "data": {
+    "onLabel": "Data",
+    "scenario": "security.grantMatrix"
+  }
+}

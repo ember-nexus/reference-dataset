@@ -1,0 +1,9 @@
+{
+  "type": "User",
+  "id": "02IiNr0FNRCl2qtcBGdmWipC9oq5VKcz7QxPI",
+  "data": {
+    "name": "Giver",
+    "email": "isingroup-user-allButUpdate@grantMatrix.security.localhost.dev",
+    "scenario": "security.grantMatrix"
+  }
+}

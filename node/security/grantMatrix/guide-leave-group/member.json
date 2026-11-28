@@ -1,0 +1,9 @@
+{
+  "type": "User",
+  "id": "02IiNr0FNRCl5zTWRMaxccNF5JPEdvSyNR36Y",
+  "data": {
+    "name": "Member",
+    "email": "guide-leave-group-member@grantMatrix.security.localhost.dev",
+    "scenario": "security.grantMatrix"
+  }
+}

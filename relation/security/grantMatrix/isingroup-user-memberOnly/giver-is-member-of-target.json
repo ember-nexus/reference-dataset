@@ -1,0 +1,9 @@
+{
+  "type": "IS_IN_GROUP",
+  "id": "02IiNr0FNRCl3SH3YBr5SnIz5dKRvNnHpEP3Q",
+  "start": "02IiNr0FNRCl3QCdiBHKtj7rtyMLg3gcUo0AE",
+  "end": "02IiNr0FNRCl3RkINKU1ODv8XCn57w8z4hmG3",
+  "data": {
+    "scenario": "security.grantMatrix"
+  }
+}

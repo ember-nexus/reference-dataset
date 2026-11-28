@@ -1,0 +1,9 @@
+{
+  "type": "User",
+  "id": "02IiNr0FNRCl0pL17gLUDbwGX0CTs2NAKmGBg",
+  "data": {
+    "name": "Giver",
+    "email": "delete-user-owner@grantMatrix.security.localhost.dev",
+    "scenario": "security.grantMatrix"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "OWNS",
+  "id": "02IiNr0FNRClIMvBUvm3ujF7r8Y1D2hxRjWkL",
+  "start": "02IiNr0FNRClIMNwnmYwgPrhJvRQk0OxcyjsJ",
+  "end": "02IiNr0GOset2DAVzPyk0UOkgjFAgMDN3iuh6",
+  "data": {
+    "scenario": "security.conditionalIndex"
+  }
+}
