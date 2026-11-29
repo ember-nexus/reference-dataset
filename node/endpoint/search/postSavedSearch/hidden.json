@@ -1,0 +1,31 @@
+{
+  "type": "SavedSearch",
+  "id": "02IiNr0GPCxzIN6MBCVarijiwsZnovxnRLwTk",
+  "data": {
+    "name": "Hidden quarterly reports",
+    "query": {
+      "steps": [
+        {
+          "type": "elasticsearch-query-dsl-mixin",
+          "query": {
+            "match": {
+              "name": "{{term}}"
+            }
+          },
+          "parameters": {
+            "nodeTypes": [
+              "Data"
+            ]
+          }
+        },
+        {
+          "type": "element-hydration"
+        }
+      ],
+      "parameters": {
+        "term": "quarterly"
+      }
+    },
+    "scenario": "endpoint.search.postSavedSearch"
+  }
+}

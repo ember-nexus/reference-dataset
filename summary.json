@@ -1,7 +1,7 @@
 {
   "backupCreated": "2023-05-06 12:00:00 UTC",
-  "nodeCount": 1271,
-  "relationCount": 2989,
+  "nodeCount": 1293,
+  "relationCount": 3036,
   "fileCount": 69,
   "graphStructure": {
     "nodeTypes": [
@@ -11,6 +11,7 @@
       "Group",
       "Location",
       "Plant",
+      "SavedSearch",
       "Sphere",
       "State",
       "Tag",
@@ -21,6 +22,7 @@
     "relationTypes": [
       "HAS_CREATE_ACCESS",
       "HAS_DELETE_ACCESS",
+      "HAS_EXECUTE_ACCESS",
       "HAS_READ_ACCESS",
       "HAS_SEARCH_ACCESS",
       "HAS_STATE",

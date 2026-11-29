@@ -1,0 +1,15 @@
+{
+  "type": "SavedSearch",
+  "id": "02IiNr0GPCxzIN5kCG205oyqtkso1wkWvjptj",
+  "data": {
+    "name": "Saved search with a query which is not valid anymore",
+    "query": {
+      "steps": [
+        {
+          "type": "no-such-step-type"
+        }
+      ]
+    },
+    "scenario": "endpoint.search.postSavedSearch"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "User",
+  "id": "02IiNr0GPCxzIMbEcxyCGw6NBeFrne44CgzRP",
+  "data": {
+    "name": "Carol",
+    "email": "carol@postSavedSearch.endpoint.localhost.dev",
+    "scenario": "endpoint.search.postSavedSearch"
+  }
+}

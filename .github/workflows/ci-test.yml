@@ -9,7 +9,7 @@ jobs:
     runs-on: ubuntu-latest
     name: 'JSON lint'
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v5
       - run: docker pull cytopia/jsonlint
       - run: ./lint-json.sh
 
@@ -17,7 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     name: 'Markdown lint'
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v5
       - run: docker pull tmknom/markdownlint
       - run: docker run --rm -v $(pwd):/work tmknom/markdownlint '**/*.md' --ignore CHANGELOG.md
 
@@ -25,6 +25,6 @@ jobs:
     runs-on: ubuntu-latest
     name: 'Verify no duplicate'
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v5
       - run: sudo apt-get install -y moreutils
       - run: ./update-backup.sh
