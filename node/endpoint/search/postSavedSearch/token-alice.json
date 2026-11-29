@@ -1,0 +1,11 @@
+{
+  "type": "Token",
+  "id": "02IiNr0GPCxzIMaCiKN9vrvKDYkjE3Yi5lxw6",
+  "data": {
+    "token": "secret-token:0FRdQiGVBRB3eoUl42crKA",
+    "hash": "d2c39e0c15de9742bfd2770720789149e89cf1bc1396145512327cabb918e190",
+    "note": "Token contains token only due to testing purposes.",
+    "state": "ACTIVE",
+    "scenario": "endpoint.search.postSavedSearch"
+  }
+}

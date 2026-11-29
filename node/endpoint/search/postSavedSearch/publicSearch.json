@@ -1,0 +1,31 @@
+{
+  "type": "SavedSearch",
+  "id": "02IiNr0GPCz9FgGjfwMZZWH3qkdK79K2KS9UH",
+  "data": {
+    "name": "Public quarterly reports",
+    "query": {
+      "steps": [
+        {
+          "type": "elasticsearch-query-dsl-mixin",
+          "query": {
+            "match": {
+              "name": "{{term}}"
+            }
+          },
+          "parameters": {
+            "nodeTypes": [
+              "Data"
+            ]
+          }
+        },
+        {
+          "type": "element-hydration"
+        }
+      ],
+      "parameters": {
+        "term": "quarterly"
+      }
+    },
+    "scenario": "endpoint.search.postSavedSearch"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "type": "SavedSearch",
+  "id": "02IiNr0GPCzFieWU2rTfKsjYiT2yK4AKikSZF",
+  "data": {
+    "name": "Shareable quarterly reports",
+    "query": {
+      "steps": [
+        {
+          "type": "elasticsearch-query-dsl-mixin",
+          "query": {
+            "match": {
+              "name": "{{term}}"
+            }
+          },
+          "parameters": {
+            "nodeTypes": [
+              "Data"
+            ]
+          }
+        },
+        {
+          "type": "element-hydration"
+        }
+      ],
+      "parameters": {
+        "term": "quarterly"
+      }
+    },
+    "scenario": "endpoint.search.postSavedSearch"
+  }
+}

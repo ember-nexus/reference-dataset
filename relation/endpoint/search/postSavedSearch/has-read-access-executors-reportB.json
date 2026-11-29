@@ -1,0 +1,9 @@
+{
+  "type": "HAS_READ_ACCESS",
+  "id": "02IiNr0GPCxzINcFy9E5JJTHgdeZr0961d8eG",
+  "start": "02IiNr0GPCxzIN6WC0MXo5rmp9DE6qaqt9xCi",
+  "end": "02IiNr0GPCxzIN7fcgG5BuqZJi30Pcu4LtxB5",
+  "data": {
+    "scenario": "endpoint.search.postSavedSearch"
+  }
+}

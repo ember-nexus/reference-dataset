@@ -1,0 +1,9 @@
+{
+  "type": "IS_IN_GROUP",
+  "id": "02IiNr0GPCxzIN6q9ltks8G1pKLsDgXOx36pk",
+  "start": "02IiNr0GPCxzIN6P6HyyHLXSpBnMGoAbxIhFL",
+  "end": "02IiNr0GPCxzIN6WC0MXo5rmp9DE6qaqt9xCi",
+  "data": {
+    "scenario": "endpoint.search.postSavedSearch"
+  }
+}

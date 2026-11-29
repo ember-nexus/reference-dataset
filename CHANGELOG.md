@@ -6,6 +6,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## Unreleased
+### Added
+- Endpoint scenario `endpoint.search.postSavedSearch`: saved searches (`SavedSearch` nodes with a stored pipeline in
+  `query`) with users who may only run, only read or neither run nor read them, an inherited `HAS_EXECUTE_ACCESS`
+  through a group, and a saved search whose stored query is not valid anymore.
+### Changed
+- Security scenario `security.grantMatrix`: givers who hold "every access" now also hold `HAS_EXECUTE_ACCESS`, as
+  `OWNS` and `IS_IN_GROUP` hand out all seven accesses. The scenarios `allSix*` are renamed to `allSeven*`, and the
+  new scenario `isingroup-user-allButExecute` has a giver who holds every access but `HAS_EXECUTE_ACCESS`.
+- CI: actions which still ran on Node.js 16 or 20 were updated, the release type of the release workflow is a dropdown.
 
 ## 0.1.4 - 2026-11-29
 ### Added
