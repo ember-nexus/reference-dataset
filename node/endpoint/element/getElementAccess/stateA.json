@@ -1,0 +1,8 @@
+{
+  "type": "State",
+  "id": "02IiNr0GPCDq6ValA59VVnfqi4lSAC0Du43i7",
+  "data": {
+    "name": "State A",
+    "scenario": "endpoint.element.getElementAccess"
+  }
+}

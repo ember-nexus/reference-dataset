@@ -1,0 +1,9 @@
+{
+  "type": "REFERENCES",
+  "id": "02IiNr0GPCDq7c4CR6VY68KScJn3mkTPqXlSN",
+  "start": "02IiNr0GPCDq6fwSHhWQJtdE8nGBnwUnGhHqA",
+  "end": "02IiNr0GPCDq6gzf3uCJSCuQ2GtsogV6ROgh0",
+  "data": {
+    "scenario": "endpoint.element.getElementAccess"
+  }
+}

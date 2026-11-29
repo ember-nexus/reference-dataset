@@ -1,0 +1,9 @@
+{
+  "type": "Data",
+  "id": "02IiNr0GPCDq6i2dAl3wrxT2cYeNrziiCaeQT",
+  "data": {
+    "name": "Doc conditional",
+    "createdBy": "02IiNr0GPCDq6MkGxMyqwlXNGinOuJCHfGH92",
+    "scenario": "endpoint.element.getElementAccess"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "Data",
+  "id": "02IiNr0GPCDq6aEZTR77WAXksL86pwIiaWoYf",
+  "data": {
+    "name": "Doc ownerOnly",
+    "scenario": "endpoint.element.getElementAccess"
+  }
+}

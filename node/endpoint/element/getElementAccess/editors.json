@@ -1,0 +1,8 @@
+{
+  "type": "Group",
+  "id": "02IiNr0GPCDq6QOyrnRIQQxXDq3l3RPKTUZ2k",
+  "data": {
+    "name": "Editors",
+    "scenario": "endpoint.element.getElementAccess"
+  }
+}

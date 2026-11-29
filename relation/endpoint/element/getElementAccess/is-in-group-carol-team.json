@@ -1,0 +1,9 @@
+{
+  "type": "IS_IN_GROUP",
+  "id": "02IiNr0GPCDq7GHbOL1zsjjd44bygGNoSX5Jc",
+  "start": "02IiNr0GPCDq6OJKOIO6ZGZ3NjtlBETggEGfz",
+  "end": "02IiNr0GPCDq6UYODMVX65bOrReYMg2Wfs5v7",
+  "data": {
+    "scenario": "endpoint.element.getElementAccess"
+  }
+}

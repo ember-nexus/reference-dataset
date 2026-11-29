@@ -1,0 +1,8 @@
+{
+  "type": "Data",
+  "id": "02IiNr0GPCDq6cK2ep9sA7HlHnFx8oWFQtP0r",
+  "data": {
+    "name": "Doc nested",
+    "scenario": "endpoint.element.getElementAccess"
+  }
+}
