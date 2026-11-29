@@ -1,0 +1,8 @@
+{
+  "type": "Group",
+  "id": "02IiNr0GPCDq6SSGN16eVCmOXrsXrF77dncnq",
+  "data": {
+    "name": "Second",
+    "scenario": "endpoint.element.getElementAccess"
+  }
+}

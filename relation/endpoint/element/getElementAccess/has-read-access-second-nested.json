@@ -1,0 +1,9 @@
+{
+  "type": "HAS_READ_ACCESS",
+  "id": "02IiNr0GPCDq7N1LPC1M2ennDtxIsLIk09aUB",
+  "start": "02IiNr0GPCDq6SSGN16eVCmOXrsXrF77dncnq",
+  "end": "02IiNr0GPCDq6cK2ep9sA7HlHnFx8oWFQtP0r",
+  "data": {
+    "scenario": "endpoint.element.getElementAccess"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "HAS_READ_ACCESS",
+  "id": "02IiNr0GPCDq72nNLdn2531djjv7kWA19NmAy",
+  "start": "02IiNr0GPCDq6LhrEqKZGZSqVv0utssJw3uo0",
+  "end": "02IiNr0GPCDq6KfeDDF2xpddEIw4o60H70HI6",
+  "data": {
+    "onLabel": "User",
+    "scenario": "endpoint.element.getElementAccess"
+  }
+}

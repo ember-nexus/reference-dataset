@@ -1,0 +1,10 @@
+{
+  "type": "HAS_DELETE_ACCESS",
+  "id": "02IiNr0GPCDq7RAe7RyvGiNHdtwBzC2IyWlfp",
+  "start": "02IiNr0GPCDq6SSGN16eVCmOXrsXrF77dncnq",
+  "end": "02IiNr0GPCDq6i2dAl3wrxT2cYeNrziiCaeQT",
+  "data": {
+    "onLabel": "Data",
+    "scenario": "endpoint.element.getElementAccess"
+  }
+}

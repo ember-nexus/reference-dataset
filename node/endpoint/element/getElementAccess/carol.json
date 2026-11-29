@@ -1,0 +1,9 @@
+{
+  "type": "User",
+  "id": "02IiNr0GPCDq6OJKOIO6ZGZ3NjtlBETggEGfz",
+  "data": {
+    "name": "Carol",
+    "email": "carol@getElementAccess.endpoint.localhost.dev",
+    "scenario": "endpoint.element.getElementAccess"
+  }
+}

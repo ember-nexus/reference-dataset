@@ -1,0 +1,11 @@
+{
+  "type": "Token",
+  "id": "02IiNr0GPCDq6YB9sGdhcdgmRFG8UFsR2Kp8M",
+  "data": {
+    "token": "secret-token:m645AtdO7nx1vOhLE5DPxA",
+    "hash": "f9749d48cdd8f5a5b6facba2a352c94a825ff6bb3f584d51509803349193ebf2",
+    "note": "Token contains token only due to testing purposes.",
+    "state": "ACTIVE",
+    "scenario": "endpoint.element.getElementAccess"
+  }
+}

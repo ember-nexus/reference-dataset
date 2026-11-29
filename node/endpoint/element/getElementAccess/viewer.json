@@ -1,0 +1,9 @@
+{
+  "type": "User",
+  "id": "02IiNr0GPCDq6LhrEqKZGZSqVv0utssJw3uo0",
+  "data": {
+    "name": "Viewer",
+    "email": "viewer@getElementAccess.endpoint.localhost.dev",
+    "scenario": "endpoint.element.getElementAccess"
+  }
+}
