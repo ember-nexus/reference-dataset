@@ -1,15 +1,17 @@
 # Changelog
-
 All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## Unreleased
+
+## 0.1.5 - 2026-11-29
 ### Added
 - Endpoint scenario `endpoint.search.postSavedSearch`: saved searches (`SavedSearch` nodes with a stored pipeline in
   `query`) with users who may only run, only read or neither run nor read them, an inherited `HAS_EXECUTE_ACCESS`
   through a group, and a saved search whose stored query is not valid anymore.
+
 ### Changed
 - Security scenario `security.grantMatrix`: givers who hold "every access" now also hold `HAS_EXECUTE_ACCESS`, as
   `OWNS` and `IS_IN_GROUP` hand out all seven accesses. The scenarios `allSix*` are renamed to `allSeven*`, and the
