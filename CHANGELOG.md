@@ -5,6 +5,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## Unreleased
+### Added
+- Endpoint scenario `endpoint.user.roles`: users with and without role assignments (the internal property `_roles`),
+  assignments of different issuers and of a role which is not defined, and tokens with and without `capabilities`, to
+  test the role and capability endpoints, `GET /me` and `POST /token` with capabilities. Some users are meant for
+  the roles `role-manager` and `indexer`, which are only defined by a custom instance configuration.
 
 ## 0.1.5 - 2026-11-29
 ### Added
