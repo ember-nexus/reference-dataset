@@ -1,0 +1,14 @@
+{
+  "type": "Token",
+  "id": "02IiNr0GPDtGX3F8sPgnIsptfU7HCRYxlBOLv",
+  "data": {
+    "token": "secret-token:hBMFgFvfpjVlcP7F1EUL3G",
+    "hash": "1cbf963c8d25456d8e0af64f22ac2b3bf39d1f3d9251a5edd3744483c640abf4",
+    "note": "Token contains token only due to testing purposes.",
+    "state": "ACTIVE",
+    "capabilities": [
+      "role.assign"
+    ],
+    "scenario": "endpoint.user.roles"
+  }
+}

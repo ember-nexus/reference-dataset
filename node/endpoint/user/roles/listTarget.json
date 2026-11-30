@@ -1,0 +1,29 @@
+{
+  "type": "User",
+  "id": "02IiNr0GPDtGWrHvgiE8vdPpWcd4fF7R80Sqn",
+  "data": {
+    "name": "User",
+    "email": "listTarget@roles.user.endpoint.localhost.dev",
+    "scenario": "endpoint.user.roles",
+    "_passwordHash": "$argon2i$v=19$m=65536,t=4,p=1$Y0tlcWJyeDNKSHhBMGR2TA$+dSJbs8S+236knAVs8ibnVgQliADyKHR+YmWmOtvnoc",
+    "password": "1234",
+    "note": "User contains password only due to testing purposes.",
+    "_roles": [
+      {
+        "role": "admin",
+        "issuer": "cli",
+        "assigned": "2026-11-29T21:01:00+00:00"
+      },
+      {
+        "role": "role-manager",
+        "issuer": "api:user:02IiNr0GPDtGWj0ND8tzBin5iLwibNVGtjWWU",
+        "assigned": "2026-11-29T21:05:00+00:00"
+      },
+      {
+        "role": "ghost",
+        "issuer": "cli",
+        "assigned": "2026-11-29T21:10:00+00:00"
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "OWNS",
+  "id": "02IiNr0GPDtGXB1IQRo0NqgWCIgz2B0NAar0S",
+  "start": "02IiNr0GPDtGWl3s4f6bxZWekeW6Kz6voe8HO",
+  "end": "02IiNr0GPDtGX9y9KVVvUatj6rkf8pG0E5f5u",
+  "data": {
+    "scenario": "endpoint.user.roles"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "User",
+  "id": "02IiNr0GPDtGWy3FOoYmoGq7N1givE2kj3Cwo",
+  "data": {
+    "name": "User",
+    "email": "exampleAssignTarget@roles.user.endpoint.localhost.dev",
+    "scenario": "endpoint.user.roles",
+    "_passwordHash": "$argon2i$v=19$m=65536,t=4,p=1$Y0tlcWJyeDNKSHhBMGR2TA$+dSJbs8S+236knAVs8ibnVgQliADyKHR+YmWmOtvnoc",
+    "password": "1234",
+    "note": "User contains password only due to testing purposes."
+  }
+}
