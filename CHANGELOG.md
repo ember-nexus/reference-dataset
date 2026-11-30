@@ -5,6 +5,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## Unreleased
+
+## 0.1.6 - 2026-11-30
 ### Added
 - Endpoint scenario `endpoint.user.roles`: users with and without role assignments (the internal property `_roles`),
   assignments of different issuers and of a role which is not defined, and tokens with and without `capabilities`, to
