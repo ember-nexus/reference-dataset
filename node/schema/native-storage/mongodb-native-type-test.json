@@ -1,0 +1,185 @@
+{
+  "type": "MongoDbNativeTypeTest",
+  "id": "02IiNr0GPJmyfRuMlG23cTMgx3L7p3zVeW8f1",
+  "data": {
+    "created": "2026-12-01T21:27:48+00:00",
+    "integerValue": 42,
+    "floatValue": 3.5,
+    "stringValue": "hello world",
+    "booleanValue": true,
+    "vectorValue": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "pointValue": {
+      "type": "Point",
+      "coordinates": [
+        13.4,
+        52.5
+      ]
+    },
+    "lineStringValue": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          0.5,
+          0.5
+        ],
+        [
+          1.5,
+          1.5
+        ],
+        [
+          2.5,
+          1.5
+        ]
+      ]
+    },
+    "polygonValue": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            10.5,
+            0.5
+          ],
+          [
+            10.5,
+            10.5
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ],
+        [
+          [
+            1.5,
+            1.5
+          ],
+          [
+            2.5,
+            1.5
+          ],
+          [
+            2.5,
+            2.5
+          ],
+          [
+            1.5,
+            1.5
+          ]
+        ]
+      ]
+    },
+    "multiPointValue": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          13.4,
+          52.5
+        ],
+        [
+          2.35,
+          48.85
+        ]
+      ]
+    },
+    "multiLineStringValue": {
+      "type": "MultiLineString",
+      "coordinates": [
+        [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            1.5,
+            1.5
+          ]
+        ],
+        [
+          [
+            5.5,
+            5.5
+          ],
+          [
+            6.5,
+            6.5
+          ]
+        ]
+      ]
+    },
+    "multiPolygonValue": {
+      "type": "MultiPolygon",
+      "coordinates": [
+        [
+          [
+            [
+              0.5,
+              0.5
+            ],
+            [
+              3.5,
+              0.5
+            ],
+            [
+              3.5,
+              3.5
+            ],
+            [
+              0.5,
+              0.5
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              5.5,
+              5.5
+            ],
+            [
+              8.5,
+              5.5
+            ],
+            [
+              8.5,
+              8.5
+            ],
+            [
+              5.5,
+              5.5
+            ]
+          ]
+        ]
+      ]
+    },
+    "listValue": [
+      "alpha",
+      "beta",
+      "gamma"
+    ],
+    "documentValue": {
+      "text": "a",
+      "number": 7,
+      "child": {
+        "flag": true,
+        "items": [
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    "updated": "2026-12-01T21:27:48+00:00",
+    "updatedBy": "02IiNr0GPDtGWj0ND8tzBin5iLwibNVGtjWWU",
+    "scenario": "schema.nativeStorage",
+    "createdBy": "02IiNr0GPDtGWj0ND8tzBin5iLwibNVGtjWWU"
+  }
+}
