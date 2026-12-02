@@ -1,0 +1,58 @@
+{
+  "type": "Schema",
+  "id": "02IiNr0GPJmyJgnNdZbzz0YfbG0f1AC88o2pv",
+  "data": {
+    "created": "2026-12-01T21:27:45+00:00",
+    "properties": {
+      "integerValue": {
+        "type": "integer",
+        "required": false,
+        "nullable": false,
+        "storage": "neo4j"
+      },
+      "floatValue": {
+        "type": "number",
+        "required": false,
+        "nullable": false,
+        "storage": "neo4j"
+      },
+      "stringValue": {
+        "type": "string",
+        "required": false,
+        "nullable": false,
+        "storage": "neo4j"
+      },
+      "booleanValue": {
+        "type": "boolean",
+        "required": false,
+        "nullable": false,
+        "storage": "neo4j"
+      },
+      "vectorValue": {
+        "type": "vector",
+        "required": false,
+        "nullable": false,
+        "dimensions": 3,
+        "elementType": "float",
+        "similarity": "cosine",
+        "storage": "neo4j"
+      },
+      "pointValue": {
+        "type": "point",
+        "required": false,
+        "nullable": false,
+        "dimensions": 2,
+        "storage": "neo4j"
+      }
+    },
+    "rules": [],
+    "name": "Neo4jNodeNativeTypeTest",
+    "updated": "2026-12-01T21:27:45+00:00",
+    "mode": "partial",
+    "updatedBy": "02IiNr0GPDtGWj0ND8tzBin5iLwibNVGtjWWU",
+    "createdBy": "02IiNr0GPDtGWj0ND8tzBin5iLwibNVGtjWWU",
+    "kind": "node",
+    "builtIn": false,
+    "version": 1
+  }
+}

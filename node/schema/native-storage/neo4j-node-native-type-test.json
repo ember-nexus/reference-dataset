@@ -1,0 +1,27 @@
+{
+  "type": "Neo4jNodeNativeTypeTest",
+  "id": "02IiNr0GPJmyRDoDd6wh5rCVkFy2kBejSSgbE",
+  "data": {
+    "created": "2026-12-01T21:27:46+00:00",
+    "updated": "2026-12-01T21:27:46+00:00",
+    "updatedBy": "02IiNr0GPDtGWj0ND8tzBin5iLwibNVGtjWWU",
+    "vectorValue": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "floatValue": 3.5,
+    "stringValue": "hello world",
+    "pointValue": {
+      "type": "Point",
+      "coordinates": [
+        13.4,
+        52.5
+      ]
+    },
+    "scenario": "schema.nativeStorage",
+    "createdBy": "02IiNr0GPDtGWj0ND8tzBin5iLwibNVGtjWWU",
+    "integerValue": 42,
+    "booleanValue": true
+  }
+}

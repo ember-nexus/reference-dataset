@@ -1,7 +1,7 @@
 {
   "backupCreated": "2023-05-06 12:00:00 UTC",
-  "nodeCount": 1312,
-  "relationCount": 3042,
+  "nodeCount": 1316,
+  "relationCount": 3043,
   "fileCount": 69,
   "graphStructure": {
     "nodeTypes": [
@@ -10,6 +10,8 @@
       "Data",
       "Group",
       "Location",
+      "MongoDbNativeTypeTest",
+      "Neo4jNodeNativeTypeTest",
       "Plant",
       "SavedSearch",
       "Sphere",
@@ -32,6 +34,7 @@
       "IS_LOCATED_IN",
       "IS_MEMBER_OF",
       "LIKES",
+      "NEO4J_RELATION_NATIVE_TYPE_TEST",
       "OWNS",
       "RELATED",
       "RELATION",
