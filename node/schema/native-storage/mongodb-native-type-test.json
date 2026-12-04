@@ -2,7 +2,7 @@
   "type": "MongoDbNativeTypeTest",
   "id": "02IiNr0GPJmyfRuMlG23cTMgx3L7p3zVeW8f1",
   "data": {
-    "created": "2026-12-01T21:27:48+00:00",
+    "createdAt": "2026-12-01T21:27:48+00:00",
     "integerValue": 42,
     "floatValue": 3.5,
     "stringValue": "hello world",
@@ -59,19 +59,19 @@
         ],
         [
           [
-            1.5,
+            5.5,
             1.5
           ],
           [
-            2.5,
+            7.5,
             1.5
           ],
           [
-            2.5,
-            2.5
+            7.5,
+            3.5
           ],
           [
-            1.5,
+            5.5,
             1.5
           ]
         ]
@@ -177,7 +177,7 @@
         ]
       }
     },
-    "updated": "2026-12-01T21:27:48+00:00",
+    "updatedAt": "2026-12-01T21:27:48+00:00",
     "updatedBy": "02IiNr0GPDtGWj0ND8tzBin5iLwibNVGtjWWU",
     "scenario": "schema.nativeStorage",
     "createdBy": "02IiNr0GPDtGWj0ND8tzBin5iLwibNVGtjWWU"

@@ -2,99 +2,87 @@
   "type": "Schema",
   "id": "02IiNr0GPJmyeVnacplpQkt98L5b8Qig0Ny2N",
   "data": {
-    "created": "2026-12-01T21:27:48+00:00",
+    "createdAt": "2026-12-01T21:27:48+00:00",
     "properties": {
       "integerValue": {
         "type": "integer",
         "required": false,
-        "nullable": false,
-        "storage": "mongodb"
+        "storage": "document"
       },
       "floatValue": {
         "type": "number",
         "required": false,
-        "nullable": false,
-        "storage": "mongodb"
+        "storage": "document"
       },
       "stringValue": {
         "type": "string",
         "required": false,
-        "nullable": false,
-        "storage": "mongodb"
+        "storage": "document"
       },
       "booleanValue": {
         "type": "boolean",
         "required": false,
-        "nullable": false,
-        "storage": "mongodb"
+        "storage": "document"
       },
       "vectorValue": {
         "type": "vector",
         "required": false,
-        "nullable": false,
         "dimensions": 3,
         "elementType": "float",
         "similarity": "cosine",
-        "storage": "mongodb"
+        "storage": "document",
+        "visibility": "public"
       },
       "pointValue": {
         "type": "point",
         "required": false,
-        "nullable": false,
         "dimensions": 2,
-        "storage": "mongodb"
+        "storage": "document"
       },
       "lineStringValue": {
         "type": "linestring",
         "required": false,
-        "nullable": false,
         "dimensions": 2,
-        "storage": "mongodb"
+        "storage": "document"
       },
       "polygonValue": {
         "type": "polygon",
         "required": false,
-        "nullable": false,
         "dimensions": 2,
-        "storage": "mongodb"
+        "storage": "document"
       },
       "multiPointValue": {
         "type": "multipoint",
         "required": false,
-        "nullable": false,
         "dimensions": 2,
-        "storage": "mongodb"
+        "storage": "document"
       },
       "multiLineStringValue": {
         "type": "multilinestring",
         "required": false,
-        "nullable": false,
         "dimensions": 2,
-        "storage": "mongodb"
+        "storage": "document"
       },
       "multiPolygonValue": {
         "type": "multipolygon",
         "required": false,
-        "nullable": false,
         "dimensions": 2,
-        "storage": "mongodb"
+        "storage": "document"
       },
       "listValue": {
         "type": "list",
         "required": false,
-        "nullable": false,
-        "storage": "mongodb"
+        "storage": "document"
       },
       "documentValue": {
         "type": "object",
         "required": false,
-        "nullable": false,
-        "storage": "mongodb"
+        "storage": "document"
       }
     },
     "rules": [],
     "name": "MongoDbNativeTypeTest",
-    "updated": "2026-12-01T21:27:48+00:00",
+    "updatedAt": "2026-12-01T21:27:48+00:00",
     "mode": "partial",
     "updatedBy": "02IiNr0GPDtGWj0ND8tzBin5iLwibNVGtjWWU",
     "createdBy": "02IiNr0GPDtGWj0ND8tzBin5iLwibNVGtjWWU",

@@ -5,6 +5,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## Unreleased
+### Changed
+- The properties `created` and `updated` of all elements are renamed to `createdAt` and `updatedAt`, as the API renamed
+  them. Older API versions can not load this dataset, newer ones also load the older releases.
 
 ## 0.1.8 - 2026-12-02
 

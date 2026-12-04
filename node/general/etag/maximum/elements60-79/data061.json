@@ -3,8 +3,8 @@
   "id": "02IiNr0EPf9nVLB4fEkzdC7gfepox9TNOpi4p",
   "data": {
     "name": "Data 061",
-    "created": "2020-01-01T00:00:00+00:00",
-    "updated": "2020-01-01T00:00:00+00:00",
+    "createdAt": "2020-01-01T00:00:00+00:00",
+    "updatedAt": "2020-01-01T00:00:00+00:00",
     "scenario": "general.etag.maximum"
   }
 }

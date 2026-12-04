@@ -3,8 +3,8 @@
   "id": "02IiNr0EPf9nVLCBTerjK3kykorm75pIfUa0S",
   "data": {
     "name": "Data 2",
-    "created": "2020-01-01T00:00:00+00:00",
-    "updated": "2020-01-01T00:00:00+00:00",
+    "createdAt": "2020-01-01T00:00:00+00:00",
+    "updatedAt": "2020-01-01T00:00:00+00:00",
     "scenario": "general.etag.update-owns-relation"
   }
 }

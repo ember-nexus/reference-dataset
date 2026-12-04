@@ -4,8 +4,8 @@
   "start": "02IiNr0EPf9nVLBMi92ri5znDJKppce5OxmM2",
   "end": "02IiNr0EPf9nVLBp4mNiltySq7jyCWco86XX0",
   "data": {
-    "created": "2020-01-01T00:00:00+00:00",
-    "updated": "2020-01-01T00:00:00+00:00",
+    "createdAt": "2020-01-01T00:00:00+00:00",
+    "updatedAt": "2020-01-01T00:00:00+00:00",
     "scenario": "general.etag.maximum"
   }
 }

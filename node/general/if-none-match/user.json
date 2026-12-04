@@ -4,8 +4,8 @@
   "data": {
     "name": "User",
     "email": "user@if-none-match.general.localhost.dev",
-    "created": "2020-01-01T00:00:00+00:00",
-    "updated": "2020-01-01T00:00:00+00:00",
+    "createdAt": "2020-01-01T00:00:00+00:00",
+    "updatedAt": "2020-01-01T00:00:00+00:00",
     "scenario": "general.if-none-match"
   }
 }
