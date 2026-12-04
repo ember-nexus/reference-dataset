@@ -2,52 +2,47 @@
   "type": "Schema",
   "id": "02IiNr0GPJmyVCHgqnzAXVWPKfJIdtQNMzIZc",
   "data": {
-    "created": "2026-12-01T21:27:47+00:00",
+    "createdAt": "2026-12-01T21:27:47+00:00",
     "properties": {
       "integerValue": {
         "type": "integer",
         "required": false,
-        "nullable": false,
-        "storage": "neo4j"
+        "storage": "graph"
       },
       "floatValue": {
         "type": "number",
         "required": false,
-        "nullable": false,
-        "storage": "neo4j"
+        "storage": "graph"
       },
       "stringValue": {
         "type": "string",
         "required": false,
-        "nullable": false,
-        "storage": "neo4j"
+        "storage": "graph"
       },
       "booleanValue": {
         "type": "boolean",
         "required": false,
-        "nullable": false,
-        "storage": "neo4j"
+        "storage": "graph"
       },
       "vectorValue": {
         "type": "vector",
         "required": false,
-        "nullable": false,
         "dimensions": 3,
         "elementType": "float",
         "similarity": "cosine",
-        "storage": "neo4j"
+        "storage": "graph",
+        "visibility": "public"
       },
       "pointValue": {
         "type": "point",
         "required": false,
-        "nullable": false,
         "dimensions": 2,
-        "storage": "neo4j"
+        "storage": "graph"
       }
     },
     "rules": [],
     "name": "NEO4J_RELATION_NATIVE_TYPE_TEST",
-    "updated": "2026-12-01T21:27:47+00:00",
+    "updatedAt": "2026-12-01T21:27:47+00:00",
     "mode": "partial",
     "updatedBy": "02IiNr0GPDtGWj0ND8tzBin5iLwibNVGtjWWU",
     "createdBy": "02IiNr0GPDtGWj0ND8tzBin5iLwibNVGtjWWU",

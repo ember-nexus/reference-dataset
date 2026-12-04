@@ -4,8 +4,8 @@
   "start": "02IiNr0EPf9nVLC5IWN7C5UTSZNuNYlEQoZc5",
   "end": "02IiNr0EPf9nVLATLi5sh4UANSFqRY3o17BL5",
   "data": {
-    "created": "2020-01-01T00:00:00+00:00",
-    "updated": "2020-01-01T00:00:00+00:00",
+    "createdAt": "2020-01-01T00:00:00+00:00",
+    "updatedAt": "2020-01-01T00:00:00+00:00",
     "scenario": "general.etag.create-node"
   }
 }

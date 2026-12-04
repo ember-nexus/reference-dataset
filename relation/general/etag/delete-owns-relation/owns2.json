@@ -4,8 +4,8 @@
   "start": "02IiNr0EPf9nVLAdBH0o4W0bpXcdXuf59iUqU",
   "end": "02IiNr0EPf9nVLBJyNKLPvqmt1WEqC7nvmKS2",
   "data": {
-    "created": "2020-01-01T00:00:00+00:00",
-    "updated": "2020-01-01T00:00:00+00:00",
+    "createdAt": "2020-01-01T00:00:00+00:00",
+    "updatedAt": "2020-01-01T00:00:00+00:00",
     "scenario": "general.etag.delete-owns-relation"
   }
 }

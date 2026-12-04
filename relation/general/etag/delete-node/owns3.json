@@ -4,8 +4,8 @@
   "start": "02IiNr0EPf9nVLAjfDCCvtEAl7QPLRSmkNYhz",
   "end": "02IiNr0EPf9nVLCCZaJdkHQz66bpmlslLzBrt",
   "data": {
-    "created": "2020-01-01T00:00:00+00:00",
-    "updated": "2020-01-01T00:00:00+00:00",
+    "createdAt": "2020-01-01T00:00:00+00:00",
+    "updatedAt": "2020-01-01T00:00:00+00:00",
     "scenario": "general.etag.delete-node"
   }
 }

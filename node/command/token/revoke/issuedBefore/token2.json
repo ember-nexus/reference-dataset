@@ -7,6 +7,6 @@
     "scenario": "command.token.revoke.issuedBefore",
     "note": "Token contains token only due to testing purposes.",
     "state": "ACTIVE",
-    "created": "2023-01-01T00:00:00+00:00"
+    "createdAt": "2023-01-01T00:00:00+00:00"
   }
 }
