@@ -1,0 +1,41 @@
+{
+  "type": "Schema",
+  "id": "02IiNr0GPRh8ARcPWOVoWYNuIUbhGC7leCm0D",
+  "data": {
+    "createdAt": "2026-12-04T12:00:00+00:00",
+    "properties": {
+      "title": {
+        "type": "string",
+        "required": false
+      },
+      "description": {
+        "type": "string",
+        "required": false
+      },
+      "descriptionEmbedding": {
+        "type": "vector",
+        "required": false,
+        "dimensions": 384,
+        "elementType": "float",
+        "similarity": "cosine",
+        "embedding": {
+          "provider": "test",
+          "source": "document.title != nil && document.description != nil ? document.title + \": \" + document.description : nil"
+        },
+        "visibility": "hidden",
+        "index": [
+          "vector"
+        ]
+      }
+    },
+    "rules": [],
+    "name": "KnowledgeArticle",
+    "updatedAt": "2026-12-04T12:00:00+00:00",
+    "mode": "partial",
+    "updatedBy": "02IiNr0GPRh8IoTyJhhpoI3h2bpn2GRg75sBh",
+    "createdBy": "02IiNr0GPRh8IoTyJhhpoI3h2bpn2GRg75sBh",
+    "kind": "node",
+    "builtIn": false,
+    "version": 1
+  }
+}

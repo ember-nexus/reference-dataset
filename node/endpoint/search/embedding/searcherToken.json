@@ -1,0 +1,14 @@
+{
+  "type": "Token",
+  "id": "02IiNr0GPRh8ZYGgKCw9N8sTiClZTalgpil8A",
+  "data": {
+    "token": "secret-token:l3yBThGQKYT04HtP2GczWF",
+    "hash": "997908b1ecb45d7f1dd896faf103cd97dfc11d4934b6da689ecbadd6daf74868",
+    "note": "Token contains token only due to testing purposes.",
+    "state": "ACTIVE",
+    "capabilities": [
+      "embedding.create"
+    ],
+    "scenario": "endpoint.search.embedding"
+  }
+}

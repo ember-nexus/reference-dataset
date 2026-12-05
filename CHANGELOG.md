@@ -5,8 +5,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## Unreleased
+### Added
+- Endpoint scenario `endpoint.search.embedding`: the type `KnowledgeArticle` with a schema whose vector property
+  `descriptionEmbedding` is calculated by the embedding provider `test` from the title and the description, articles with
+  precomputed vectors (model `sentence-transformers/all-MiniLM-L6-v2`), one of them owned by another user, and a user
+  with the role `search` and tokens with and without the capability `embedding.create`, to test the search step
+  `text-embedding` and kNN searches.
 
 ## 0.2.0 - 2026-12-04
+
 ### Changed
 - The properties `created` and `updated` of all elements are renamed to `createdAt` and `updatedAt`, as the API renamed
   them. Older API versions can not load this dataset, newer ones also load the older releases.
