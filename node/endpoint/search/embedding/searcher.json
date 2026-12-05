@@ -1,0 +1,19 @@
+{
+  "type": "User",
+  "id": "02IiNr0GPRh8IoTyJhhpoI3h2bpn2GRg75sBh",
+  "data": {
+    "name": "User",
+    "email": "searcher@embedding.search.endpoint.localhost.dev",
+    "scenario": "endpoint.search.embedding",
+    "_passwordHash": "$argon2i$v=19$m=65536,t=4,p=1$Y0tlcWJyeDNKSHhBMGR2TA$+dSJbs8S+236knAVs8ibnVgQliADyKHR+YmWmOtvnoc",
+    "password": "1234",
+    "note": "User contains password only due to testing purposes.",
+    "_roles": [
+      {
+        "role": "search",
+        "issuer": "cli",
+        "assigned": "2026-12-04T12:00:00+00:00"
+      }
+    ]
+  }
+}

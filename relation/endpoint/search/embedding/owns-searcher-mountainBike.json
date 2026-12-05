@@ -1,0 +1,9 @@
+{
+  "type": "OWNS",
+  "id": "02IiNr0GPRhA3c01waDlGjuGqAF0a8WGUC82u",
+  "start": "02IiNr0GPRh8IoTyJhhpoI3h2bpn2GRg75sBh",
+  "end": "02IiNr0GPRh971naZquHFfpuOO89XxD01he2z",
+  "data": {
+    "scenario": "endpoint.search.embedding"
+  }
+}

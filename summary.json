@@ -1,7 +1,7 @@
 {
   "backupCreated": "2023-05-06 12:00:00 UTC",
-  "nodeCount": 1316,
-  "relationCount": 3043,
+  "nodeCount": 1325,
+  "relationCount": 3050,
   "fileCount": 69,
   "graphStructure": {
     "nodeTypes": [
@@ -9,6 +9,7 @@
       "Comment",
       "Data",
       "Group",
+      "KnowledgeArticle",
       "Location",
       "MongoDbNativeTypeTest",
       "Neo4jNodeNativeTypeTest",
