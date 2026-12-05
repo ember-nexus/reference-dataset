@@ -1,0 +1,18 @@
+{
+  "type": "Venue",
+  "id": "02IiNr0GPV85w3kl1dIsAAHvy1Ettu3mmYSes",
+  "data": {
+    "name": "Sanssouci Palace",
+    "category": "museum",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        13.038325,
+        52.404751
+      ]
+    },
+    "scenario": "endpoint.search.geo",
+    "createdBy": "02IiNr0GPV85vqHhM49BeOGnFv13ra0t5Xvd3",
+    "updatedBy": "02IiNr0GPV85vqHhM49BeOGnFv13ra0t5Xvd3"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "User",
+  "id": "02IiNr0GPV85vrJgAT5ahHFpU10gybmo6EcM0",
+  "data": {
+    "name": "User",
+    "email": "other@geo.search.endpoint.localhost.dev",
+    "scenario": "endpoint.search.geo",
+    "_passwordHash": "$argon2i$v=19$m=65536,t=4,p=1$Y0tlcWJyeDNKSHhBMGR2TA$+dSJbs8S+236knAVs8ibnVgQliADyKHR+YmWmOtvnoc",
+    "password": "1234",
+    "note": "User contains password only due to testing purposes."
+  }
+}

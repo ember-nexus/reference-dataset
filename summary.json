@@ -1,13 +1,14 @@
 {
   "backupCreated": "2023-05-06 12:00:00 UTC",
-  "nodeCount": 1325,
-  "relationCount": 3050,
+  "nodeCount": 1342,
+  "relationCount": 3065,
   "fileCount": 69,
   "graphStructure": {
     "nodeTypes": [
       "Collection",
       "Comment",
       "Data",
+      "DeliveryZone",
       "Group",
       "KnowledgeArticle",
       "Location",
@@ -20,7 +21,8 @@
       "Tag",
       "Taxon",
       "Token",
-      "User"
+      "User",
+      "Venue"
     ],
     "relationTypes": [
       "HAS_CREATE_ACCESS",

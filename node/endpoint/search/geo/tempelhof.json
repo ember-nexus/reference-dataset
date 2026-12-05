@@ -1,0 +1,37 @@
+{
+  "type": "DeliveryZone",
+  "id": "02IiNr0GPV85w9TrWi7i6JJVUkXrGxQpWSsfd",
+  "data": {
+    "name": "Tempelhof",
+    "area": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            13.38,
+            52.46
+          ],
+          [
+            13.42,
+            52.46
+          ],
+          [
+            13.42,
+            52.485
+          ],
+          [
+            13.38,
+            52.485
+          ],
+          [
+            13.38,
+            52.46
+          ]
+        ]
+      ]
+    },
+    "scenario": "endpoint.search.geo",
+    "createdBy": "02IiNr0GPV85vqHhM49BeOGnFv13ra0t5Xvd3",
+    "updatedBy": "02IiNr0GPV85vqHhM49BeOGnFv13ra0t5Xvd3"
+  }
+}

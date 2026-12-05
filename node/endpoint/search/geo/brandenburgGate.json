@@ -1,0 +1,18 @@
+{
+  "type": "Venue",
+  "id": "02IiNr0GPV85vvz5Itxulpsz4gQx2GKsumc08",
+  "data": {
+    "name": "Brandenburg Gate",
+    "category": "monument",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        13.377704,
+        52.516275
+      ]
+    },
+    "scenario": "endpoint.search.geo",
+    "createdBy": "02IiNr0GPV85vqHhM49BeOGnFv13ra0t5Xvd3",
+    "updatedBy": "02IiNr0GPV85vqHhM49BeOGnFv13ra0t5Xvd3"
+  }
+}

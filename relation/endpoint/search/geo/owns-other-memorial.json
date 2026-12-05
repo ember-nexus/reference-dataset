@@ -1,0 +1,9 @@
+{
+  "type": "OWNS",
+  "id": "02IiNr0GPV85wLuksYJomKrb4P5tVm2Ey0mZ7",
+  "start": "02IiNr0GPV85vrJgAT5ahHFpU10gybmo6EcM0",
+  "end": "02IiNr0GPV85w4oDPv9F2zt206BYVbcwoyRoN",
+  "data": {
+    "scenario": "endpoint.search.geo"
+  }
+}

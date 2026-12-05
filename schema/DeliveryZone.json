@@ -1,0 +1,30 @@
+{
+  "type": "Schema",
+  "id": "02IiNr0GPV85vuwySH4l0nitDx7TvB9vS1Kym",
+  "data": {
+    "createdAt": "2026-12-05T12:00:00+00:00",
+    "properties": {
+      "name": {
+        "type": "string",
+        "required": false
+      },
+      "area": {
+        "type": "polygon",
+        "required": false,
+        "dimensions": 2,
+        "index": [
+          "geo"
+        ]
+      }
+    },
+    "rules": [],
+    "name": "DeliveryZone",
+    "updatedAt": "2026-12-05T12:00:00+00:00",
+    "mode": "partial",
+    "updatedBy": "02IiNr0GPV85vqHhM49BeOGnFv13ra0t5Xvd3",
+    "createdBy": "02IiNr0GPV85vqHhM49BeOGnFv13ra0t5Xvd3",
+    "kind": "node",
+    "builtIn": false,
+    "version": 1
+  }
+}

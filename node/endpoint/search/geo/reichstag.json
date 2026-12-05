@@ -1,0 +1,18 @@
+{
+  "type": "Venue",
+  "id": "02IiNr0GPV85vxWomCYAwStXP74FCMiAJLhni",
+  "data": {
+    "name": "Reichstag Building",
+    "category": "building",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        13.376198,
+        52.518623
+      ]
+    },
+    "scenario": "endpoint.search.geo",
+    "createdBy": "02IiNr0GPV85vqHhM49BeOGnFv13ra0t5Xvd3",
+    "updatedBy": "02IiNr0GPV85vqHhM49BeOGnFv13ra0t5Xvd3"
+  }
+}

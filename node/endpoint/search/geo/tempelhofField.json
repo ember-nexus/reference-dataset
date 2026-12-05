@@ -1,0 +1,18 @@
+{
+  "type": "Venue",
+  "id": "02IiNr0GPV85w2CgBZUjWSOda3wzSo5baEdmv",
+  "data": {
+    "name": "Tempelhof Field",
+    "category": "park",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        13.401395,
+        52.473138
+      ]
+    },
+    "scenario": "endpoint.search.geo",
+    "createdBy": "02IiNr0GPV85vqHhM49BeOGnFv13ra0t5Xvd3",
+    "updatedBy": "02IiNr0GPV85vqHhM49BeOGnFv13ra0t5Xvd3"
+  }
+}

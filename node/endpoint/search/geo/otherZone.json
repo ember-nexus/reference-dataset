@@ -1,0 +1,37 @@
+{
+  "type": "DeliveryZone",
+  "id": "02IiNr0GPV85wBXsCA12hU1YpWDMaPYBQqPAZ",
+  "data": {
+    "name": "Zone of another user",
+    "area": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            13.3,
+            52.45
+          ],
+          [
+            13.5,
+            52.45
+          ],
+          [
+            13.5,
+            52.56
+          ],
+          [
+            13.3,
+            52.56
+          ],
+          [
+            13.3,
+            52.45
+          ]
+        ]
+      ]
+    },
+    "scenario": "endpoint.search.geo",
+    "createdBy": "02IiNr0GPV85vrJgAT5ahHFpU10gybmo6EcM0",
+    "updatedBy": "02IiNr0GPV85vrJgAT5ahHFpU10gybmo6EcM0"
+  }
+}

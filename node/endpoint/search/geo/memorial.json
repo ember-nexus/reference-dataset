@@ -1,0 +1,18 @@
+{
+  "type": "Venue",
+  "id": "02IiNr0GPV85w4oDPv9F2zt206BYVbcwoyRoN",
+  "data": {
+    "name": "Memorial to the Murdered Jews of Europe",
+    "category": "monument",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        13.378849,
+        52.513916
+      ]
+    },
+    "scenario": "endpoint.search.geo",
+    "createdBy": "02IiNr0GPV85vrJgAT5ahHFpU10gybmo6EcM0",
+    "updatedBy": "02IiNr0GPV85vrJgAT5ahHFpU10gybmo6EcM0"
+  }
+}
