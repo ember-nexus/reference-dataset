@@ -1,0 +1,11 @@
+{
+  "type": "Token",
+  "id": "02IiNr0GPV85vsrm0nCIrB8N0RgWrg26G4B1I",
+  "data": {
+    "token": "secret-token:eIRHwVWnKyRR6JVipo5BBc",
+    "hash": "2915ee26a232e37f6be7ba5f58d1caf61fd85ee98d43a25efa8bd6a4a8245b98",
+    "note": "Token contains token only due to testing purposes.",
+    "state": "ACTIVE",
+    "scenario": "endpoint.search.geo"
+  }
+}

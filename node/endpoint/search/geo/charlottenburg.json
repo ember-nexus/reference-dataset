@@ -1,0 +1,37 @@
+{
+  "type": "DeliveryZone",
+  "id": "02IiNr0GPV85w8RB4RDrqaEO2THYuVEf2nPcK",
+  "data": {
+    "name": "Charlottenburg",
+    "area": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            13.28,
+            52.49
+          ],
+          [
+            13.34,
+            52.49
+          ],
+          [
+            13.34,
+            52.53
+          ],
+          [
+            13.28,
+            52.53
+          ],
+          [
+            13.28,
+            52.49
+          ]
+        ]
+      ]
+    },
+    "scenario": "endpoint.search.geo",
+    "createdBy": "02IiNr0GPV85vqHhM49BeOGnFv13ra0t5Xvd3",
+    "updatedBy": "02IiNr0GPV85vqHhM49BeOGnFv13ra0t5Xvd3"
+  }
+}

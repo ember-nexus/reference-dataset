@@ -1,0 +1,18 @@
+{
+  "type": "Venue",
+  "id": "02IiNr0GPV85w08IbHfRYBjY3DESi3k8kDv4C",
+  "data": {
+    "name": "Museum Island",
+    "category": "museum",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        13.401078,
+        52.520008
+      ]
+    },
+    "scenario": "endpoint.search.geo",
+    "createdBy": "02IiNr0GPV85vqHhM49BeOGnFv13ra0t5Xvd3",
+    "updatedBy": "02IiNr0GPV85vqHhM49BeOGnFv13ra0t5Xvd3"
+  }
+}

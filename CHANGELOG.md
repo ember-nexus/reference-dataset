@@ -5,6 +5,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## Unreleased
+### Added
+- Endpoint scenario `endpoint.search.geo`: the types `Venue` (a `point` property `location`) and `DeliveryZone` (a
+  `polygon` property `area`, one zone with a hole) with schemas and geo indices, places in and around Berlin, one venue
+  and one zone owned by another user, and a user with a token, to test geospatial searches (points near a position,
+  areas which contain a point) and the geo functions of Expr in search expressions.
 
 ## 0.2.1 - 2026-12-05
 ### Added

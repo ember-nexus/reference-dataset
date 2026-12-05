@@ -1,0 +1,18 @@
+{
+  "type": "Venue",
+  "id": "02IiNr0GPV85vyZma9JPm7eSCqHNhtOob5LPe",
+  "data": {
+    "name": "Checkpoint Charlie",
+    "category": "monument",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        13.390372,
+        52.507541
+      ]
+    },
+    "scenario": "endpoint.search.geo",
+    "createdBy": "02IiNr0GPV85vqHhM49BeOGnFv13ra0t5Xvd3",
+    "updatedBy": "02IiNr0GPV85vqHhM49BeOGnFv13ra0t5Xvd3"
+  }
+}
