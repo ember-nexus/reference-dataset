@@ -1,0 +1,8 @@
+{
+  "type": "File",
+  "id": "02IiNr0FNRCkxWt0WBDGrM5YuEPtwu37ysNTr",
+  "data": {
+    "name": "empty-element.txt",
+    "scenario": "endpoint.webdav.get"
+  }
+}

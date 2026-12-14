@@ -1,0 +1,8 @@
+{
+  "type": "Data",
+  "id": "02IiNr0FNRCkxYyqi8J1SXItiFsyDn1aS7xCe",
+  "data": {
+    "name": "implicit-folder",
+    "scenario": "endpoint.webdav.get"
+  }
+}

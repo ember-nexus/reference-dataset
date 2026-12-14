@@ -1,0 +1,8 @@
+{
+  "type": "Data",
+  "id": "02IiNr0FNRCky1UqyzBrACOgtuSNF0RnEJ0FR",
+  "data": {
+    "name": "note",
+    "scenario": "endpoint.webdav.delete"
+  }
+}

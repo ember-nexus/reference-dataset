@@ -1,0 +1,8 @@
+{
+  "type": "Data",
+  "id": "02IiNr0FNRCky7DHwHX9t4Zx6b234K9iJ9ASS",
+  "data": {
+    "name": "implicit-folder",
+    "scenario": "endpoint.webdav.delete"
+  }
+}

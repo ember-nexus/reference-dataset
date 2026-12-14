@@ -1,0 +1,17 @@
+{
+  "type": "File",
+  "id": "02IiNr0FNRCkxUpOrp3fStXCct7lQ33RjOEUQ",
+  "data": {
+    "name": "report",
+    "scenario": "endpoint.webdav.get",
+    "hasFile": true
+  },
+  "file": {
+    "contentLength": 12,
+    "extension": "txt",
+    "mimeType": "text/plain",
+    "hash": {
+      "sha256": "a249508310c419161c25f0cd4f5e54af99c2cc9508721334b7d8cbde2a560b19"
+    }
+  }
+}

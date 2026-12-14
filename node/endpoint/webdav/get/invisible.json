@@ -1,0 +1,8 @@
+{
+  "type": "Data",
+  "id": "02IiNr0FNRCkxb2lqFhQOxyEGUgzH1JvnPlnl",
+  "data": {
+    "name": "invisible",
+    "scenario": "endpoint.webdav.get"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "Folder",
+  "id": "02IiNr0FNRCky4cDJhITfz7E6cSrHgJ77ULhf",
+  "data": {
+    "name": "keeper",
+    "scenario": "endpoint.webdav.delete"
+  }
+}

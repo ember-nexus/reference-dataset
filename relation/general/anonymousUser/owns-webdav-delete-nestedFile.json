@@ -1,0 +1,9 @@
+{
+  "type": "OWNS",
+  "id": "02IiNr0FNRCkyOKpJ5V6Ls354Zo1pYgfS1X0g",
+  "start": "02IiNr0FNRCkyMmbbxuKnkcVwHW9YKuw6vEPQ",
+  "end": "02IiNr0FNRCkyNpO5umhbTlWABADOBgmLtcYp",
+  "data": {
+    "scenario": "general.anonymousUser"
+  }
+}

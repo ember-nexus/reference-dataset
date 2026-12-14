@@ -5,6 +5,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## Unreleased
+### Added
+- Endpoint scenarios `endpoint.webdav.get`, `endpoint.webdav.head`, `endpoint.webdav.put` and `endpoint.webdav.delete`:
+  trees of elements of the types `File` and `Folder` together with implicit files and folders (elements which have a
+  file or own one without being of those types), each with a user and a token, to test the WebDAV endpoints. The put
+  scenario also has a user who may only read the tree, the delete scenario a file which is owned by two folders.
+- A tree of files and folders for the anonymous user in the scenario `general.anonymousUser`, folder `webdav`, to test
+  WebDAV clients which can't send a token.
 
 ## 0.2.2 - 2026-12-05
 ### Added

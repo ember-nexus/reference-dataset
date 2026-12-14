@@ -1,0 +1,17 @@
+{
+  "type": "File",
+  "id": "02IiNr0FNRCkxwJbeBEJn5PStflMkCruBWuNf",
+  "data": {
+    "name": "file.txt",
+    "scenario": "endpoint.webdav.delete",
+    "hasFile": true
+  },
+  "file": {
+    "contentLength": 11,
+    "extension": "",
+    "mimeType": "text/plain",
+    "hash": {
+      "sha256": "d1b2a2f2152aee32966008052472da74ef957cc95f5652508bf666c7a931dbb2"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "File",
+  "id": "02IiNr0FNRCkxmSocnP7TD8RUm4IFZEsLhalL",
+  "data": {
+    "name": "without-binary.txt",
+    "scenario": "endpoint.webdav.put"
+  }
+}

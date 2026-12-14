@@ -1,0 +1,17 @@
+{
+  "type": "Data",
+  "id": "02IiNr0FNRCkyDRaR7BMarCeD0aC573mAcxxU",
+  "data": {
+    "name": "implicit.txt",
+    "scenario": "general.anonymousUser",
+    "hasFile": true
+  },
+  "file": {
+    "contentLength": 29,
+    "extension": "",
+    "mimeType": "text/plain",
+    "hash": {
+      "sha256": "66696b2bb057fec96ff65610268675131104e739529a627436d6b10d351680aa"
+    }
+  }
+}

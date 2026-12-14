@@ -1,0 +1,17 @@
+{
+  "type": "File",
+  "id": "02IiNr0FNRCkxZzl93d6mvqYGYlnDuyLOSRcF",
+  "data": {
+    "name": "child.txt",
+    "scenario": "endpoint.webdav.get",
+    "hasFile": true
+  },
+  "file": {
+    "contentLength": 29,
+    "extension": "",
+    "mimeType": "text/plain",
+    "hash": {
+      "sha256": "970e66b0f4c479c4998e61c4593c8c1f87e628590c1e1dd41ddba6aa76a2afb6"
+    }
+  }
+}

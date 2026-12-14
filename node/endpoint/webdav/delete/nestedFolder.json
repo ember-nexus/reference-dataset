@@ -1,0 +1,8 @@
+{
+  "type": "Folder",
+  "id": "02IiNr0FNRCky2YW0Lm0bPT9iWaaxS9owixI2",
+  "data": {
+    "name": "deeper",
+    "scenario": "endpoint.webdav.delete"
+  }
+}

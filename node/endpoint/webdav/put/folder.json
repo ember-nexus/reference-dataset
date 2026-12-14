@@ -1,0 +1,8 @@
+{
+  "type": "Folder",
+  "id": "02IiNr0FNRCkxqbJuePNGBuit96E7Phqyu9M4",
+  "data": {
+    "name": "folder",
+    "scenario": "endpoint.webdav.put"
+  }
+}

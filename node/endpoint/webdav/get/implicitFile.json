@@ -1,0 +1,17 @@
+{
+  "type": "Data",
+  "id": "02IiNr0FNRCkxXva633MwSANZTMntolGgRhkU",
+  "data": {
+    "name": "implicit.txt",
+    "scenario": "endpoint.webdav.get",
+    "hasFile": true
+  },
+  "file": {
+    "contentLength": 29,
+    "extension": "",
+    "mimeType": "text/plain",
+    "hash": {
+      "sha256": "66696b2bb057fec96ff65610268675131104e739529a627436d6b10d351680aa"
+    }
+  }
+}
