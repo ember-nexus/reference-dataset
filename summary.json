@@ -1,14 +1,16 @@
 {
   "backupCreated": "2023-05-06 12:00:00 UTC",
-  "nodeCount": 1342,
-  "relationCount": 3065,
-  "fileCount": 69,
+  "nodeCount": 1401,
+  "relationCount": 3121,
+  "fileCount": 94,
   "graphStructure": {
     "nodeTypes": [
       "Collection",
       "Comment",
       "Data",
       "DeliveryZone",
+      "File",
+      "Folder",
       "Group",
       "KnowledgeArticle",
       "Location",

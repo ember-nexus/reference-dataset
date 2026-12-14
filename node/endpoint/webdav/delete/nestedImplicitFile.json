@@ -1,0 +1,17 @@
+{
+  "type": "Data",
+  "id": "02IiNr0FNRCky0T89CYUFVJlSPf0r9Cg9cL6Z",
+  "data": {
+    "name": "nested-implicit.txt",
+    "scenario": "endpoint.webdav.delete",
+    "hasFile": true
+  },
+  "file": {
+    "contentLength": 17,
+    "extension": "",
+    "mimeType": "text/plain",
+    "hash": {
+      "sha256": "7b0601d8780c83dac73877f8e1f5f1fe7a9a894c884434a6d586ca6fc912d78f"
+    }
+  }
+}

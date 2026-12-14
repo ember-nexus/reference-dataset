@@ -1,0 +1,17 @@
+{
+  "type": "File",
+  "id": "02IiNr0FNRCkxTmnN7SIiagQdzeJWVT5V8XJq",
+  "data": {
+    "name": "hello.txt",
+    "scenario": "endpoint.webdav.get",
+    "hasFile": true
+  },
+  "file": {
+    "contentLength": 29,
+    "extension": "",
+    "mimeType": "text/plain",
+    "hash": {
+      "sha256": "69e17022293de6dd71fc59c191324dddea030a20ebc631bb6c9aae0299bdf021"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "File",
+  "id": "02IiNr0FNRCky3asaRPXUd90zNwtii7UsoCh8",
+  "data": {
+    "name": "deep.txt",
+    "scenario": "endpoint.webdav.delete",
+    "hasFile": true
+  },
+  "file": {
+    "contentLength": 6,
+    "extension": "",
+    "mimeType": "text/plain",
+    "hash": {
+      "sha256": "90a12eaae3d7c866b48b8c433dccb7cfd862cf5d911a87b444a4eabc59265d0e"
+    }
+  }
+}

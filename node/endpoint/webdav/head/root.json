@@ -1,0 +1,8 @@
+{
+  "type": "Folder",
+  "id": "02IiNr0FNRCkxegSqJFaDdnU6rVspMtIwcXO2",
+  "data": {
+    "name": "webdav",
+    "scenario": "endpoint.webdav.head"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "Data",
+  "id": "02IiNr0FNRCkxxM6XVuxKVNjLvCi67SzW5oiq",
+  "data": {
+    "name": "implicit.txt",
+    "scenario": "endpoint.webdav.delete",
+    "hasFile": true
+  },
+  "file": {
+    "contentLength": 28,
+    "extension": "",
+    "mimeType": "text/plain",
+    "hash": {
+      "sha256": "b486df57bb03cc64c50c3f8caab5b78809b83cf1a0c87bbae299b8a53da6e88b"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "Token",
+  "id": "02IiNr0FNRCkxsAn0JncNm4QKSuytXvNjF8ox",
+  "data": {
+    "token": "secret-token:WebDavPutReaderAaaaaaa",
+    "hash": "a5f6c4363c51b5f85159144e5bdc0aef686363c7cc5c2add071aacbd666df249",
+    "scenario": "endpoint.webdav.put",
+    "note": "Token contains token only due to testing purposes.",
+    "state": "ACTIVE"
+  }
+}

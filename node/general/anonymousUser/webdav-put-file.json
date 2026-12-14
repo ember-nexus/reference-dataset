@@ -1,0 +1,17 @@
+{
+  "type": "File",
+  "id": "02IiNr0FNRCkyJfzgmAGOaDrUaY35NEe6sxak",
+  "data": {
+    "name": "existing.txt",
+    "scenario": "general.anonymousUser",
+    "hasFile": true
+  },
+  "file": {
+    "contentLength": 20,
+    "extension": "",
+    "mimeType": "text/plain",
+    "hash": {
+      "sha256": "0f0de5fd72988880735e49fd01d163542e719adf7bc4235ba1b0999f31ce089f"
+    }
+  }
+}
