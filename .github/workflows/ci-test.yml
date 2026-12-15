@@ -13,6 +13,14 @@ jobs:
       - run: docker pull cytopia/jsonlint
       - run: ./lint-json.sh
 
+  build-ndjson:
+    runs-on: ubuntu-latest
+    name: 'Build NDJSON'
+    steps:
+      - uses: actions/checkout@v5
+      - run: ./build-ndjson.sh "$RUNNER_TEMP/reference-dataset"
+      - run: ./lint-ndjson.py "$RUNNER_TEMP/reference-dataset"
+
   markdown-lint:
     runs-on: ubuntu-latest
     name: 'Markdown lint'
