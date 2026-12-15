@@ -5,6 +5,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## Unreleased
+### Changed
+- The release now contains the dataset as `reference-dataset.zip` (a release asset), in which nodes and relations are
+  [NDJSON](https://github.com/ndjson/ndjson-spec) grouped by type: `node/<type>/000.ndjson` and
+  `relation/<type>/000.ndjson`, one element per line, at most 500 elements or 512 MiB per file. Loading the dataset is
+  much faster, but it requires an API version which reads NDJSON backups; older versions load no nodes and relations
+  from it. The repository itself still stores one JSON file per element, grouped by scenario; the archive is built from
+  it by `build-ndjson.sh`. The source archive of the tag is not usable by the API anymore, download the asset instead.
 
 ## 0.2.3 - 2026-12-14
 ### Added

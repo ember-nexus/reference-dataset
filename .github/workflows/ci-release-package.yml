@@ -86,9 +86,17 @@ jobs:
           version: ${{ env.NEW_VERSION }}
           operation: read
 
+      # the API loads this archive, not the source archive of the tag: nodes and relations are grouped by type there
+      - name: Build reference dataset archive
+        run: |
+          ./build-ndjson.sh "$RUNNER_TEMP/reference-dataset"
+          ./lint-ndjson.py "$RUNNER_TEMP/reference-dataset"
+          (cd "$RUNNER_TEMP/reference-dataset" && zip -qr "$GITHUB_WORKSPACE/reference-dataset.zip" .)
+
       - name: Update GitHub release changelog
         uses: softprops/action-gh-release@v3
         with:
+          files: reference-dataset.zip
           tag_name: ${{ env.NEW_VERSION }}
           body: ${{ steps.get-changelog.outputs.changelog }}
           prerelease: ${{ startsWith(github.event.inputs.release-type, 'pre') }}
