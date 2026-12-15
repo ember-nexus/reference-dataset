@@ -6,6 +6,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+## 0.3.2 - 2026-12-15
+
 ## 0.3.1 - 2026-12-15
 ### Changed
 - Releases write their version into the `version` property of `summary.json` as well (it was `dev`), so that the API

@@ -47,6 +47,6 @@
     ]
   },
   "hostname": "ember-nexus",
-  "version": "0.3.1",
-  "backupVersion": "0.3.1"
+  "version": "0.3.2",
+  "backupVersion": "0.3.2"
 }
