@@ -53,7 +53,10 @@ jobs:
           version=$(cat summary.json | jq -r .backupVersion)
           bumpType=${{ github.event.inputs.release-type }}
           newVersion="$(docker run usvc/semver:latest bump $bumpType $version | tr -d '\r')"
-          jq --arg newVersion "$newVersion" '.backupVersion = $newVersion' summary.json | sponge summary.json
+          # `version` is the API version which created a backup; the API judges the format of the backup by it (`dev` is
+          # treated like a backup from before 0.2.0). The dataset is not created by a released API, so it carries its own
+          # version, which is always newer than the first version with the current backup format.
+          jq --arg newVersion "$newVersion" '.backupVersion = $newVersion | .version = $newVersion' summary.json | sponge summary.json
           echo "New version: $newVersion"
           echo "NEW_VERSION=$newVersion" >> $GITHUB_ENV
           echo "RELEASE_TAG=latest" >> $GITHUB_ENV
