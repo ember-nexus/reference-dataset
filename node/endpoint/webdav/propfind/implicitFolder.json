@@ -1,0 +1,8 @@
+{
+  "type": "Data",
+  "id": "02IiNr0GPz4ZRQA3vunuwqhMrYILEV5uU816b",
+  "data": {
+    "name": "implicit-folder",
+    "scenario": "endpoint.webdav.propfind"
+  }
+}

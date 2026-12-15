@@ -1,0 +1,8 @@
+{
+  "type": "File",
+  "id": "02IiNr0GPz4ZROaelY0s6OP3NgxOwpHKxMfYY",
+  "data": {
+    "name": "empty-element.txt",
+    "scenario": "endpoint.webdav.propfind"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "File",
+  "id": "02IiNr0GPz4ZRKxI49WClF3sq5Zdr7zmGhMNl",
+  "data": {
+    "name": "hello.txt",
+    "scenario": "endpoint.webdav.propfind",
+    "hasFile": true
+  },
+  "file": {
+    "contentLength": 28,
+    "extension": "",
+    "mimeType": "text/plain",
+    "hash": {
+      "sha256": "1089e7637d4dd7a1ece4c93f11f3bcfda5bd20017a2ef2917a0526288631e679"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "Data",
+  "id": "02IiNr0GPz4ZRP8IivAukwBjpqqXmsSh2n6fi",
+  "data": {
+    "name": "implicit.txt",
+    "scenario": "endpoint.webdav.propfind",
+    "hasFile": true
+  },
+  "file": {
+    "contentLength": 10,
+    "extension": "",
+    "mimeType": "text/plain",
+    "hash": {
+      "sha256": "e41e94bb0631933a7caaf9015ae5b050ac42c679281e7a040fc983a418babca9"
+    }
+  }
+}

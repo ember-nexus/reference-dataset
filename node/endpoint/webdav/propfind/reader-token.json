@@ -1,0 +1,11 @@
+{
+  "type": "Token",
+  "id": "02IiNr0GPz4ZRJPWWWkimqPGNYzMEMafJKFTS",
+  "data": {
+    "token": "secret-token:WebDavPropfindReaderAaa",
+    "hash": "a6bce4859422d8722571b3126a05e716337512611c01bc104fc97f9633a65759",
+    "note": "Token contains token only due to testing purposes.",
+    "state": "ACTIVE",
+    "scenario": "endpoint.webdav.propfind"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "File",
+  "id": "02IiNr0GPz4ZRM0Fih4u4FPXaPqRCtcrL9O7O",
+  "data": {
+    "name": "report",
+    "scenario": "endpoint.webdav.propfind",
+    "hasFile": true
+  },
+  "file": {
+    "contentLength": 18,
+    "extension": "txt",
+    "mimeType": "text/plain",
+    "hash": {
+      "sha256": "7a9b73715271246208682af27145527352778f20d92e877c7121e239f47079db"
+    }
+  }
+}

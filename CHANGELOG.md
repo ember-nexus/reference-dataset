@@ -5,6 +5,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## Unreleased
+### Added
+- Endpoint scenario `endpoint.webdav.propfind`: a tree of files and folders with implicit elements, an element which is
+  not part of the tree, and a user who may only read some of the elements, to test WebDAV `PROPFIND`.
 
 ## 0.3.2 - 2026-12-15
 
