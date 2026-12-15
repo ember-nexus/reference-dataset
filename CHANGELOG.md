@@ -5,6 +5,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## Unreleased
+
+## 0.3.0 - 2026-12-15
 ### Changed
 - The release now contains the dataset as `reference-dataset.zip` (a release asset), in which nodes and relations are
   [NDJSON](https://github.com/ndjson/ndjson-spec) grouped by type: `node/<type>/000.ndjson` and
