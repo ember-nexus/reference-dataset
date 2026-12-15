@@ -1,0 +1,11 @@
+{
+  "type": "Token",
+  "id": "02IiNr0GQ0M8XKn2EvS2KwCCk4K9tnR0fEzcm",
+  "data": {
+    "token": "secret-token:WebDavMkcolReaderAaaaa",
+    "hash": "7eae24fdf1e742179a291f471f513234804569b2881990f1f465f7d1f70fd18b",
+    "scenario": "endpoint.webdav.mkcol",
+    "note": "Token contains token only due to testing purposes.",
+    "state": "ACTIVE"
+  }
+}

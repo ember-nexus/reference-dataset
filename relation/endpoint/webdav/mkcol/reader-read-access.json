@@ -1,0 +1,9 @@
+{
+  "type": "HAS_READ_ACCESS",
+  "id": "02IiNr0GQ0M8XOvxMjtjczn68Sv5CQ4V3MwYh",
+  "start": "02IiNr0GQ0M8XJkU5nIVDnq7B2E4Qx6V944Jw",
+  "end": "02IiNr0GQ0M8XG6VeTCTCEJhYK1pCYGWMAcQw",
+  "data": {
+    "scenario": "endpoint.webdav.mkcol"
+  }
+}
