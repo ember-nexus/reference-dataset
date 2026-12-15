@@ -1,0 +1,8 @@
+{
+  "type": "Folder",
+  "id": "02IiNr0GPz4ZRRjDbjoGZBsygJRrlVnyeK91k",
+  "data": {
+    "name": "folder",
+    "scenario": "endpoint.webdav.propfind"
+  }
+}

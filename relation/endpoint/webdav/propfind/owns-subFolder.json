@@ -1,0 +1,9 @@
+{
+  "type": "OWNS",
+  "id": "02IiNr0GPz4ZRglfcZ8GxIwQyuHdpjcNI9zMa",
+  "start": "02IiNr0GPz4ZRRjDbjoGZBsygJRrlVnyeK91k",
+  "end": "02IiNr0GPz4ZRTmP3TGYFOOTRGulKalpuL90s",
+  "data": {
+    "scenario": "endpoint.webdav.propfind"
+  }
+}

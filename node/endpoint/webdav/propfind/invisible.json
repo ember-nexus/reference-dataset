@@ -1,0 +1,8 @@
+{
+  "type": "Data",
+  "id": "02IiNr0GPz4ZRUJdmTk5TJrE2TZs3UBH33wJO",
+  "data": {
+    "name": "invisible",
+    "scenario": "endpoint.webdav.propfind"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "HAS_READ_ACCESS",
+  "id": "02IiNr0GPz4ZRhnNh6MtWENV7WG4InWKTCXQ6",
+  "start": "02IiNr0GPz4ZRIsYVL2SHmtYNMeP3Pv1J34zj",
+  "end": "02IiNr0GPz4ZRKSENaMaxr8PGbsTAL2Ql7ECE",
+  "data": {
+    "onLabel": "Folder",
+    "scenario": "endpoint.webdav.propfind"
+  }
+}

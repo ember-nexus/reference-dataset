@@ -1,0 +1,17 @@
+{
+  "type": "File",
+  "id": "02IiNr0GPz4ZRNZL0hoH2QCadlalfEDodcRJJ",
+  "data": {
+    "name": "Grüße & Co 100% #1.txt",
+    "scenario": "endpoint.webdav.propfind",
+    "hasFile": true
+  },
+  "file": {
+    "contentLength": 9,
+    "extension": "",
+    "mimeType": "text/plain",
+    "hash": {
+      "sha256": "29a19b9bc4f80057af9635848f50a6c6939321c10aa2065813fa71dfa57d2cac"
+    }
+  }
+}
