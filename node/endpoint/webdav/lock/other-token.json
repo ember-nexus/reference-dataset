@@ -1,0 +1,14 @@
+{
+  "type": "Token",
+  "id": "02IiNr0GQ0YXwWMf97fztDxVNImXJk90xQA2S",
+  "data": {
+    "token": "secret-token:WebDavLockOtherAaaaaaa",
+    "hash": "89bb3b554eddaf8929fd0bbf9e029d5f3d409bdf19877972936a061217545b69",
+    "scenario": "endpoint.webdav.lock",
+    "note": "Token contains token only due to testing purposes.",
+    "state": "ACTIVE",
+    "capabilities": [
+      "lock.unlock"
+    ]
+  }
+}
