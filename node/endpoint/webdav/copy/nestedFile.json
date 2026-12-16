@@ -1,0 +1,17 @@
+{
+  "type": "File",
+  "id": "02IiNr0GQ2srVZyv4MGiKK1Au1w1OsBOZKakO",
+  "data": {
+    "name": "nested.txt",
+    "scenario": "endpoint.webdav.copy",
+    "hasFile": true
+  },
+  "file": {
+    "contentLength": 22,
+    "extension": "",
+    "mimeType": "text/plain",
+    "hash": {
+      "sha256": "be4e26126dcde4a613fba36161d1a95bbf05e03f9fdc964d21d4ff3f2aa5f0a5"
+    }
+  }
+}

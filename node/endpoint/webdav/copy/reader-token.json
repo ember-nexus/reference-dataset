@@ -1,0 +1,11 @@
+{
+  "type": "Token",
+  "id": "02IiNr0GQ2srVZz6XolVdswtv3U4pyORVr0Sn",
+  "data": {
+    "token": "secret-token:WebDavCopyReaderAaaaaa",
+    "hash": "cb3fe5000f0af1d7aac483a935ce685d25bbd36ff7e751abbd5611f6cfc90a03",
+    "note": "Token contains token only due to testing purposes.",
+    "state": "ACTIVE",
+    "scenario": "endpoint.webdav.copy"
+  }
+}

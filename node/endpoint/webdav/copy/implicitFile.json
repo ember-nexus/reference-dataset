@@ -1,0 +1,18 @@
+{
+  "type": "Data",
+  "id": "02IiNr0GQ2srVZz24OCVZEI9CnYcX8CPMnfUH",
+  "data": {
+    "name": "implicit.txt",
+    "amount": 42,
+    "scenario": "endpoint.webdav.copy",
+    "hasFile": true
+  },
+  "file": {
+    "contentLength": 24,
+    "extension": "",
+    "mimeType": "text/plain",
+    "hash": {
+      "sha256": "5794456d778310e7d482bd934c992ffd88514d866b8f129e5b90f0d196c33627"
+    }
+  }
+}
