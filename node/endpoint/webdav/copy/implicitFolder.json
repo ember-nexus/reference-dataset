@@ -1,0 +1,9 @@
+{
+  "type": "Data",
+  "id": "02IiNr0GQ2srVZxQF7Zn0RfUyOI2vCnuhxKYI",
+  "data": {
+    "name": "implicit-folder",
+    "amount": 7,
+    "scenario": "endpoint.webdav.copy"
+  }
+}

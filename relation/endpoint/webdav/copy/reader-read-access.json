@@ -1,0 +1,9 @@
+{
+  "type": "HAS_READ_ACCESS",
+  "id": "02IiNr0GQ2srVZxpRVQs7ZNgvRGDYYCFTDeSn",
+  "start": "02IiNr0GQ2srVZxzY1w4QbuEDMWzxjAXcwCee",
+  "end": "02IiNr0GQ2srVZxUTPOqHmc96X8qr76N4NnYN",
+  "data": {
+    "scenario": "endpoint.webdav.copy"
+  }
+}

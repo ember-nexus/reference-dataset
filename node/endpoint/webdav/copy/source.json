@@ -1,0 +1,9 @@
+{
+  "type": "Folder",
+  "id": "02IiNr0GQ2srVZypHsYyw4i3Jao7FEaHLH22O",
+  "data": {
+    "name": "source",
+    "description": "copied with the folder",
+    "scenario": "endpoint.webdav.copy"
+  }
+}

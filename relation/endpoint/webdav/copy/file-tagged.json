@@ -1,0 +1,9 @@
+{
+  "type": "HAS_TAG",
+  "id": "02IiNr0GQ2srVaUlfHRavE8MxDZ9wEOAKA2tA",
+  "start": "02IiNr0GQ2srVZyoR4hiFj093yD4eINyuqcsS",
+  "end": "02IiNr0GQ2srVZyIMBbFnZ4Z3TaVFo43FH8QV",
+  "data": {
+    "scenario": "endpoint.webdav.copy"
+  }
+}

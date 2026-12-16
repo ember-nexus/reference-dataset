@@ -1,0 +1,18 @@
+{
+  "type": "File",
+  "id": "02IiNr0GQ2srVZyoR4hiFj093yD4eINyuqcsS",
+  "data": {
+    "name": "file.txt",
+    "color": "blue",
+    "scenario": "endpoint.webdav.copy",
+    "hasFile": true
+  },
+  "file": {
+    "contentLength": 20,
+    "extension": "",
+    "mimeType": "text/plain",
+    "hash": {
+      "sha256": "e4bc4724ebb932de670b1e47f5789530a0190f94edd50d7e549a0c1c7de263a2"
+    }
+  }
+}
