@@ -1,0 +1,11 @@
+{
+  "type": "Token",
+  "id": "02IiNr0GQ2MB3dDyQb2ylNd1uyiDU6DZ233Vh",
+  "data": {
+    "token": "secret-token:WebDavMoveReaderAaaaaa",
+    "hash": "b3553a3869b32db937b6ac638dd840fe9560b1d84f159f1774e02b98e00ba150",
+    "scenario": "endpoint.webdav.move",
+    "note": "Token contains token only due to testing purposes.",
+    "state": "ACTIVE"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "OWNS",
+  "id": "02IiNr0GQ2MB3eGkF5B39FZl9n7GbXOAZEfuP",
+  "start": "02IiNr0GQ2MB3bfxZoFBtSoDpTdcDE584CQzr",
+  "end": "02IiNr0GQ2MB3cBmR9VBx94Bz7IgiWlMAL06G",
+  "data": {
+    "scenario": "endpoint.webdav.move"
+  }
+}
