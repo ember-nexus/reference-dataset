@@ -1,0 +1,8 @@
+{
+  "type": "Folder",
+  "id": "02IiNr0GQ0YXwRhzkqqZ1fADcu61xsjK8F9KK",
+  "data": {
+    "name": "webdav",
+    "scenario": "endpoint.webdav.lock"
+  }
+}

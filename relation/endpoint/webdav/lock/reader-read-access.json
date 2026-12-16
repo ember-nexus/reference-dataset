@@ -1,0 +1,9 @@
+{
+  "type": "HAS_READ_ACCESS",
+  "id": "02IiNr0GQ0YXwjMS29BPz5dWAHBcirgsqRV6U",
+  "start": "02IiNr0GQ0YXwZTgQ3gyo0WPtRBDmyNsrU42L",
+  "end": "02IiNr0GQ0YXwRhzkqqZ1fADcu61xsjK8F9KK",
+  "data": {
+    "scenario": "endpoint.webdav.lock"
+  }
+}

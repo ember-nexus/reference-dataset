@@ -5,6 +5,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## Unreleased
+### Added
+- Endpoint scenario `endpoint.webdav.lock`: an empty folder with an owner, a second user who may write to it, an admin and a user
+  who may only read it, to test WebDAV `LOCK` and `UNLOCK`.
 
 ## 0.3.4 - 2026-12-15
 ### Added
