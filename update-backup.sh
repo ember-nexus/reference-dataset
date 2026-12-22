@@ -60,8 +60,19 @@ echo "Nodes:     $node_count"
 echo "Relations: $relation_count"
 echo "Files:     $file_count"
 
+# the types which exist in the dataset, sorted by code point, so that the result does not depend on the locale
+node_types=$(find ./node -type f -name "*.json" -print0 | xargs -0 cat | jq -s '[.[].type] | unique')
+relation_types=$(find ./relation -type f -name "*.json" -print0 | xargs -0 cat | jq -s '[.[].type] | unique')
+
+echo "Node types:     $(echo "$node_types" | jq -r 'length')"
+echo "Relation types: $(echo "$relation_types" | jq -r 'length')"
+
 jq --argjson node_count "$node_count" \
    --argjson relation_count "$relation_count" \
    --argjson file_count "$file_count" \
-   '. + {nodeCount: $node_count, relationCount: $relation_count, fileCount: $file_count}' \
-   summary.json | sponge summary.json
+   --argjson node_types "$node_types" \
+   --argjson relation_types "$relation_types" \
+   '. + {nodeCount: $node_count, relationCount: $relation_count, fileCount: $file_count, graphStructure: {nodeTypes: $node_types, relationTypes: $relation_types}}' \
+   summary.json > summary.json.new || { echo "Error: summary.json could not be updated."; rm -f summary.json.new; exit 1; }
+cat summary.json.new > summary.json
+rm summary.json.new

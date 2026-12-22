@@ -9,7 +9,7 @@ relation; there is no tooling on the host except `jq`, `bash` and `python3`.
   spaces (`./lint-json.sh` checks it). Nodes have `type`, `id`, `data`; relations also `start` and `end`. The `scenario`
   property in `data` repeats the folder path with dots, e.g. `endpoint.webdav.get`.
 - `schema/`: schema definitions, `file/`: files of elements, named `<element id>.<extension>`, `summary.json`:
-  versions (`version`, `backupVersion`, both set by the release workflow, do not edit) and counts.
+  versions (`version`, `backupVersion`) and counts, which the release workflow sets (`./update-backup.sh`), do not edit.
 - The release does not contain this layout: `build-ndjson.sh` groups nodes and relations by type into NDJSON files for
   the fast loader of the API. Never edit or commit generated NDJSON.
 

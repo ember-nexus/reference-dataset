@@ -1,0 +1,9 @@
+{
+  "type": "OWNS",
+  "id": "02IiNr0GQHMsdtxcfSlV9YDYoGJG9lDqe9Npg",
+  "start": "02IiNr0GQHMsdj5QkGaqAqfO8Nh08VPWUjnjS",
+  "end": "02IiNr0GQHMsdswOIYZtSiWsILEJpi7P0vmtG",
+  "data": {
+    "scenario": "endpoint.worker"
+  }
+}

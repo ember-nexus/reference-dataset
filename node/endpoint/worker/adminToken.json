@@ -1,0 +1,14 @@
+{
+  "type": "Token",
+  "id": "02IiNr0GQHMsdmBNQYVskzOonL1Yd6TBHeinf",
+  "data": {
+    "token": "secret-token:iHXMA3AqhiAWud9pw38hQv",
+    "hash": "77e63ed4d6787c51e53e5a429a798535a7516bc1873119234f8c64e2e9da99c3",
+    "note": "Token contains token only due to testing purposes.",
+    "state": "ACTIVE",
+    "capabilities": [
+      "worker.define"
+    ],
+    "scenario": "endpoint.worker"
+  }
+}

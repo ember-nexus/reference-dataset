@@ -5,7 +5,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## Unreleased
+### Added
+- Endpoint scenario `endpoint.worker`: an admin whose token has the capability `worker.define` (and one without it),
+  two users which workers run as (`runner`, `runnerTwo`), a writer which creates the elements workers react to and an
+  outsider without any role, each with a token, to test the worker and job endpoints.
+
 ### Changed
+- The release runs `update-backup.sh`, so `nodeCount`, `relationCount`, `fileCount` and `graphStructure` of `summary.json` match the released
+  scenarios (they were outdated), and a release fails on duplicate ids or files without an element.
 - JSON lint runs as one Python script (`lint-json.py`) instead of one `jsonlint` process per file: about 1 second instead
   of several minutes, and without Docker. Rules are unchanged (valid JSON, two spaces, number literals kept as written).
 

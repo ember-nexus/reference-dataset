@@ -1,8 +1,8 @@
 {
   "backupCreated": "2023-05-06 12:00:00 UTC",
-  "nodeCount": 1401,
-  "relationCount": 3121,
-  "fileCount": 94,
+  "nodeCount": 1461,
+  "relationCount": 3176,
+  "fileCount": 105,
   "graphStructure": {
     "nodeTypes": [
       "Collection",
@@ -30,6 +30,7 @@
       "HAS_CREATE_ACCESS",
       "HAS_DELETE_ACCESS",
       "HAS_EXECUTE_ACCESS",
+      "HAS_GOVERN_ACCESS",
       "HAS_READ_ACCESS",
       "HAS_SEARCH_ACCESS",
       "HAS_STATE",
@@ -41,6 +42,7 @@
       "LIKES",
       "NEO4J_RELATION_NATIVE_TYPE_TEST",
       "OWNS",
+      "REFERENCES",
       "RELATED",
       "RELATION",
       "SOME_RELATION"
