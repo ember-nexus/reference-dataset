@@ -5,6 +5,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## Unreleased
+
+## 0.3.8 - 2026-12-22
 ### Added
 - Endpoint scenario `endpoint.worker`: an admin whose token has the capability `worker.define` (and one without it),
   two users which workers run as (`runner`, `runnerTwo`), a writer which creates the elements workers react to and an
