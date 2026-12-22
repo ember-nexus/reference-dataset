@@ -5,6 +5,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## Unreleased
+### Changed
+- JSON lint runs as one Python script (`lint-json.py`) instead of one `jsonlint` process per file: about 1 second instead
+  of several minutes, and without Docker. Rules are unchanged (valid JSON, two spaces, number literals kept as written).
 
 ## 0.3.7 - 2026-12-16
 ### Added
