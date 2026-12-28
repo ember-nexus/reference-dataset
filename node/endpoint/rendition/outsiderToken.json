@@ -1,0 +1,11 @@
+{
+  "type": "Token",
+  "id": "02IiNr0GQKePnxP9XixXxvGSyUmGQd6K8zCxW",
+  "data": {
+    "token": "secret-token:46ed376a0f64eed3d1051b",
+    "hash": "eef2916181593c70b6b2a87ad32ccc1186355d55a24d1279d78a1f5d5600e946",
+    "note": "Token contains token only due to testing purposes.",
+    "state": "ACTIVE",
+    "scenario": "endpoint.rendition"
+  }
+}

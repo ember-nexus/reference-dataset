@@ -1,0 +1,14 @@
+{
+  "type": "Token",
+  "id": "02IiNr0GQKePnxPDFxVU7gaEHR06Xua0LcsyD",
+  "data": {
+    "token": "secret-token:e05bda7406cdd359793c69",
+    "hash": "89437e92bb015557cf745ed4d552c724f683f279d1b9657868249fc1401e2172",
+    "note": "Token contains token only due to testing purposes.",
+    "state": "ACTIVE",
+    "capabilities": [
+      "rendition.write"
+    ],
+    "scenario": "endpoint.rendition"
+  }
+}

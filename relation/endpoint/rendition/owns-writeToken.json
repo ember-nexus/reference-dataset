@@ -1,0 +1,9 @@
+{
+  "type": "OWNS",
+  "id": "02IiNr0GQKePnxPAdczTV7alP1tIGUV2b3eiK",
+  "start": "02IiNr0GQKePnxQI3qouFpQfItXW1qBDc4lld",
+  "end": "02IiNr0GQKePnxPDFxVU7gaEHR06Xua0LcsyD",
+  "data": {
+    "scenario": "endpoint.rendition"
+  }
+}
