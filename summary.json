@@ -1,7 +1,7 @@
 {
   "backupCreated": "2023-05-06 12:00:00 UTC",
-  "nodeCount": 1461,
-  "relationCount": 3176,
+  "nodeCount": 1467,
+  "relationCount": 3180,
   "fileCount": 105,
   "graphStructure": {
     "nodeTypes": [
@@ -49,6 +49,6 @@
     ]
   },
   "hostname": "ember-nexus",
-  "version": "0.3.8",
-  "backupVersion": "0.3.8"
+  "version": "0.3.9",
+  "backupVersion": "0.3.9"
 }
