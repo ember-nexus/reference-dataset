@@ -1,0 +1,9 @@
+{
+  "type": "HAS_READ_ACCESS",
+  "id": "02IiNr0GQfxt2GjTNh2NYTXUJosInyUysUQtE",
+  "start": "02IiNr0GQfxt27OYglfSfnsP0UPaUoOzHwDsx",
+  "end": "02IiNr0GQfxt2C4NIbvtdZKNoe8dTpPgXDma1",
+  "data": {
+    "scenario": "endpoint.externalId"
+  }
+}

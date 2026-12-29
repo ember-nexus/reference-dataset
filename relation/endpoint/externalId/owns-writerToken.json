@@ -1,0 +1,9 @@
+{
+  "type": "OWNS",
+  "id": "02IiNr0GQfxt28PXCaQv3SiY9mtHrt1D7k00M",
+  "start": "02IiNr0GQfxt27OYglfSfnsP0UPaUoOzHwDsx",
+  "end": "02IiNr0GQfxt27uPHhgpgXpAgc91K039EXjj9",
+  "data": {
+    "scenario": "endpoint.externalId"
+  }
+}

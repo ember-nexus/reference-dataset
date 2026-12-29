@@ -1,0 +1,9 @@
+{
+  "type": "ExternalCollection",
+  "id": "02IiNr0GQfxt2E8d9jjn4WSQbEFCHmb21s2xI",
+  "data": {
+    "name": "placed",
+    "elementType": "PLACED_ORDER",
+    "scenario": "endpoint.externalId"
+  }
+}

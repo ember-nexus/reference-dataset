@@ -1,0 +1,9 @@
+{
+  "type": "ExternalCollection",
+  "id": "02IiNr0GQfxt2C4NIbvtdZKNoe8dTpPgXDma1",
+  "data": {
+    "name": "customers",
+    "elementType": "Customer",
+    "scenario": "endpoint.externalId"
+  }
+}

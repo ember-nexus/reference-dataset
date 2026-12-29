@@ -1,0 +1,9 @@
+{
+  "type": "HAS_CREATE_ACCESS",
+  "id": "02IiNr0GQfxt2Fh6jlZLPZUXOt80LAF5Am8Fr",
+  "start": "02IiNr0GQfxt27OYglfSfnsP0UPaUoOzHwDsx",
+  "end": "02IiNr0GQfxt2D5dtFJK84j0WMeBzyzTVmziY",
+  "data": {
+    "scenario": "endpoint.externalId"
+  }
+}

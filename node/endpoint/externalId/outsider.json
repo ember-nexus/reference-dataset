@@ -1,0 +1,9 @@
+{
+  "type": "User",
+  "id": "02IiNr0GQfxt2AUAYTpgzGgSZ76mMcbQYVeXZ",
+  "data": {
+    "name": "External id outsider",
+    "email": "outsider@external-id.localhost.dev",
+    "scenario": "endpoint.externalId"
+  }
+}

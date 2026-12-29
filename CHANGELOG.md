@@ -5,6 +5,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## Unreleased
+### Added
+- Endpoint scenario `endpoint.externalId`: external collections for customers, orders and a relation type, records with
+  an external id, and an owner, a writer which may create records, a reader and an outsider, each with a token, to test
+  external identifiers.
 
 ## 0.3.9 - 2026-12-28
 ### Added
