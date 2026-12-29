@@ -1,14 +1,16 @@
 {
   "backupCreated": "2023-05-06 12:00:00 UTC",
-  "nodeCount": 1467,
-  "relationCount": 3180,
+  "nodeCount": 1480,
+  "relationCount": 3195,
   "fileCount": 105,
   "graphStructure": {
     "nodeTypes": [
       "Collection",
       "Comment",
+      "Customer",
       "Data",
       "DeliveryZone",
+      "ExternalCollection",
       "File",
       "Folder",
       "Group",
@@ -17,6 +19,7 @@
       "MongoDbNativeTypeTest",
       "Neo4jNodeNativeTypeTest",
       "Plant",
+      "PurchaseOrder",
       "SavedSearch",
       "Sphere",
       "State",
@@ -42,6 +45,7 @@
       "LIKES",
       "NEO4J_RELATION_NATIVE_TYPE_TEST",
       "OWNS",
+      "PLACED_ORDER",
       "REFERENCES",
       "RELATED",
       "RELATION",
@@ -49,6 +53,6 @@
     ]
   },
   "hostname": "ember-nexus",
-  "version": "0.3.9",
-  "backupVersion": "0.3.9"
+  "version": "0.3.10",
+  "backupVersion": "0.3.10"
 }
