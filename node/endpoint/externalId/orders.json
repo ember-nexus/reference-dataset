@@ -1,0 +1,9 @@
+{
+  "type": "ExternalCollection",
+  "id": "02IiNr0GQfxt2D5dtFJK84j0WMeBzyzTVmziY",
+  "data": {
+    "name": "orders",
+    "elementType": "PurchaseOrder",
+    "scenario": "endpoint.externalId"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "Customer",
+  "id": "02IiNr0GQfxt2HkeYS2N2nuXOlUNQ3fqIU7t1",
+  "data": {
+    "name": "Preloaded customer",
+    "_externalId": {
+      "collection": "02IiNr0GQfxt2C4NIbvtdZKNoe8dTpPgXDma1",
+      "key": [
+        "42",
+        "DE"
+      ]
+    },
+    "scenario": "endpoint.externalId"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "Token",
+  "id": "02IiNr0GQfxt29T9fUfClSbOEYDNbycF6SJeF",
+  "data": {
+    "token": "secret-token:aMVswctn3bl8aVGhers9VO",
+    "hash": "59b0e92eec0a97d84f610a21ab8a8b30cea7dd3d3d92640421bbffcf986465a2",
+    "note": "Token contains token only due to testing purposes.",
+    "state": "ACTIVE",
+    "scenario": "endpoint.externalId"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "PLACED_ORDER",
+  "id": "02IiNr0GQfxt2JpoTNGj1LhmJIzK0zBnwrSla",
+  "start": "02IiNr0GQfxt2HkeYS2N2nuXOlUNQ3fqIU7t1",
+  "end": "02IiNr0GQfxt2ImxQP3G9uJNO5UMDMX236DCI",
+  "data": {
+    "_externalId": {
+      "collection": "02IiNr0GQfxt2E8d9jjn4WSQbEFCHmb21s2xI",
+      "key": [
+        "42",
+        "DE",
+        "7"
+      ]
+    },
+    "scenario": "endpoint.externalId"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "PurchaseOrder",
+  "id": "02IiNr0GQfxt2ImxQP3G9uJNO5UMDMX236DCI",
+  "data": {
+    "name": "Preloaded order",
+    "_externalId": {
+      "collection": "02IiNr0GQfxt2D5dtFJK84j0WMeBzyzTVmziY",
+      "key": [
+        "7"
+      ]
+    },
+    "scenario": "endpoint.externalId"
+  }
+}
